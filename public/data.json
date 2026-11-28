@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:02:07.968Z",
+  "generatedAt": "2026-11-28T18:01:20.882Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -3079,67 +3079,6 @@
       "publishedAt": "2025-09-11T15:52:07.072282Z"
     },
     {
-      "name": "http_cache_mmkv_store",
-      "totalDownloads": 4760,
-      "monthlyDownloads": [
-        {
-          "month": "2025-11",
-          "downloads": 9
-        },
-        {
-          "month": "2025-12",
-          "downloads": 29
-        },
-        {
-          "month": "2026-01",
-          "downloads": 22
-        },
-        {
-          "month": "2026-02",
-          "downloads": 67
-        },
-        {
-          "month": "2026-03",
-          "downloads": 101
-        },
-        {
-          "month": "2026-04",
-          "downloads": 68
-        },
-        {
-          "month": "2026-05",
-          "downloads": 92
-        },
-        {
-          "month": "2026-06",
-          "downloads": 1086
-        },
-        {
-          "month": "2026-07",
-          "downloads": 1861
-        },
-        {
-          "month": "2026-08",
-          "downloads": 530
-        },
-        {
-          "month": "2026-09",
-          "downloads": 166
-        },
-        {
-          "month": "2026-10",
-          "downloads": 729
-        }
-      ],
-      "momGrowthPct": 339.1566265060241,
-      "isGrowing": true,
-      "stars": 156,
-      "description": "A DB cache store implementation with mmkv for dio_cache_interceptor and http_cache_client packages.",
-      "notFound": false,
-      "ecosystem": "pub",
-      "publishedAt": "2025-06-09T14:32:34.666856Z"
-    },
-    {
       "name": "riverpod_community_mutation",
       "totalDownloads": 3005,
       "monthlyDownloads": [
@@ -3199,6 +3138,67 @@
       "notFound": false,
       "ecosystem": "pub",
       "publishedAt": "2025-05-22T13:02:37.162979Z"
+    },
+    {
+      "name": "http_cache_mmkv_store",
+      "totalDownloads": 4760,
+      "monthlyDownloads": [
+        {
+          "month": "2025-11",
+          "downloads": 9
+        },
+        {
+          "month": "2025-12",
+          "downloads": 29
+        },
+        {
+          "month": "2026-01",
+          "downloads": 22
+        },
+        {
+          "month": "2026-02",
+          "downloads": 67
+        },
+        {
+          "month": "2026-03",
+          "downloads": 101
+        },
+        {
+          "month": "2026-04",
+          "downloads": 68
+        },
+        {
+          "month": "2026-05",
+          "downloads": 92
+        },
+        {
+          "month": "2026-06",
+          "downloads": 1086
+        },
+        {
+          "month": "2026-07",
+          "downloads": 1861
+        },
+        {
+          "month": "2026-08",
+          "downloads": 530
+        },
+        {
+          "month": "2026-09",
+          "downloads": 166
+        },
+        {
+          "month": "2026-10",
+          "downloads": 729
+        }
+      ],
+      "momGrowthPct": 339.1566265060241,
+      "isGrowing": true,
+      "stars": 156,
+      "description": "A DB cache store implementation with mmkv for dio_cache_interceptor and http_cache_client packages.",
+      "notFound": false,
+      "ecosystem": "pub",
+      "publishedAt": "2025-06-09T14:32:34.666856Z"
     },
     {
       "name": "flutter_milibris",
