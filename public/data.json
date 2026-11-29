@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:02:58.453Z",
+  "generatedAt": "2026-11-29T12:01:53.037Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -2775,58 +2775,54 @@
     },
     {
       "name": "riverpod_community_extensions",
-      "totalDownloads": 23414,
+      "totalDownloads": 23419,
       "monthlyDownloads": [
         {
-          "month": "2025-11",
-          "downloads": 487
-        },
-        {
           "month": "2025-12",
-          "downloads": 1247
+          "downloads": 1681
         },
         {
           "month": "2026-01",
-          "downloads": 730
+          "downloads": 754
         },
         {
           "month": "2026-02",
-          "downloads": 737
+          "downloads": 728
         },
         {
           "month": "2026-03",
-          "downloads": 1094
+          "downloads": 1127
         },
         {
           "month": "2026-04",
-          "downloads": 849
+          "downloads": 795
         },
         {
           "month": "2026-05",
-          "downloads": 3295
+          "downloads": 2264
         },
         {
           "month": "2026-06",
-          "downloads": 4053
+          "downloads": 5225
         },
         {
           "month": "2026-07",
-          "downloads": 2870
+          "downloads": 2754
         },
         {
           "month": "2026-08",
-          "downloads": 3219
+          "downloads": 3387
         },
         {
           "month": "2026-09",
-          "downloads": 2983
+          "downloads": 2865
         },
         {
           "month": "2026-10",
-          "downloads": 1850
+          "downloads": 1839
         }
       ],
-      "momGrowthPct": -37.981897418706,
+      "momGrowthPct": -35.81151832460733,
       "isGrowing": false,
       "stars": 9,
       "description": "Extends Riverpod ref types with additional helpers, to easily add common functionalities to your providers.",
@@ -3071,63 +3067,6 @@
       "publishedAt": "2025-09-11T15:52:07.072282Z"
     },
     {
-      "name": "riverpod_community_mutation",
-      "totalDownloads": 3003,
-      "monthlyDownloads": [
-        {
-          "month": "2025-12",
-          "downloads": 359
-        },
-        {
-          "month": "2026-01",
-          "downloads": 358
-        },
-        {
-          "month": "2026-02",
-          "downloads": 481
-        },
-        {
-          "month": "2026-03",
-          "downloads": 243
-        },
-        {
-          "month": "2026-04",
-          "downloads": 170
-        },
-        {
-          "month": "2026-05",
-          "downloads": 150
-        },
-        {
-          "month": "2026-06",
-          "downloads": 220
-        },
-        {
-          "month": "2026-07",
-          "downloads": 163
-        },
-        {
-          "month": "2026-08",
-          "downloads": 282
-        },
-        {
-          "month": "2026-09",
-          "downloads": 220
-        },
-        {
-          "month": "2026-10",
-          "downloads": 357
-        }
-      ],
-      "momGrowthPct": 62.272727272727266,
-      "isGrowing": true,
-      "stars": 3,
-      "description": "A mutation implementation for the riverpod community - made by Theodo",
-      "notFound": false,
-      "ecosystem": "pub",
-      "publishedAt": "2025-05-22T13:02:37.162979Z"
-    },
-    {
       "name": "http_cache_mmkv_store",
       "totalDownloads": 4776,
       "monthlyDownloads": [
@@ -3183,6 +3122,63 @@
       "notFound": false,
       "ecosystem": "pub",
       "publishedAt": "2025-06-09T14:32:34.666856Z"
+    },
+    {
+      "name": "riverpod_community_mutation",
+      "totalDownloads": 3003,
+      "monthlyDownloads": [
+        {
+          "month": "2025-12",
+          "downloads": 359
+        },
+        {
+          "month": "2026-01",
+          "downloads": 358
+        },
+        {
+          "month": "2026-02",
+          "downloads": 481
+        },
+        {
+          "month": "2026-03",
+          "downloads": 243
+        },
+        {
+          "month": "2026-04",
+          "downloads": 170
+        },
+        {
+          "month": "2026-05",
+          "downloads": 150
+        },
+        {
+          "month": "2026-06",
+          "downloads": 220
+        },
+        {
+          "month": "2026-07",
+          "downloads": 163
+        },
+        {
+          "month": "2026-08",
+          "downloads": 282
+        },
+        {
+          "month": "2026-09",
+          "downloads": 220
+        },
+        {
+          "month": "2026-10",
+          "downloads": 357
+        }
+      ],
+      "momGrowthPct": 62.272727272727266,
+      "isGrowing": true,
+      "stars": 3,
+      "description": "A mutation implementation for the riverpod community - made by Theodo",
+      "notFound": false,
+      "ecosystem": "pub",
+      "publishedAt": "2025-05-22T13:02:37.162979Z"
     },
     {
       "name": "flutter_milibris",
@@ -3304,15 +3300,11 @@
     },
     {
       "name": "flutter_lyra",
-      "totalDownloads": 8540,
+      "totalDownloads": 8499,
       "monthlyDownloads": [
         {
-          "month": "2025-11",
-          "downloads": 454
-        },
-        {
           "month": "2025-12",
-          "downloads": 968
+          "downloads": 1349
         },
         {
           "month": "2026-01",
@@ -3324,38 +3316,38 @@
         },
         {
           "month": "2026-03",
-          "downloads": 646
+          "downloads": 652
         },
         {
           "month": "2026-04",
-          "downloads": 285
+          "downloads": 279
         },
         {
           "month": "2026-05",
-          "downloads": 646
+          "downloads": 324
         },
         {
           "month": "2026-06",
-          "downloads": 885
+          "downloads": 1332
         },
         {
           "month": "2026-07",
-          "downloads": 839
+          "downloads": 714
         },
         {
           "month": "2026-08",
-          "downloads": 1058
+          "downloads": 1109
         },
         {
           "month": "2026-09",
-          "downloads": 1248
+          "downloads": 1235
         },
         {
           "month": "2026-10",
-          "downloads": 1023
+          "downloads": 1017
         }
       ],
-      "momGrowthPct": -18.028846153846153,
+      "momGrowthPct": -17.65182186234818,
       "isGrowing": false,
       "stars": 4,
       "description": "This package allows you to use the methods from the lyra android and ios native sdks in Flutter",
