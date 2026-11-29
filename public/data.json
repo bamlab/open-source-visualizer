@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:01:53.037Z",
+  "generatedAt": "2026-11-29T18:01:35.282Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -2832,58 +2832,54 @@
     },
     {
       "name": "adaptive_test",
-      "totalDownloads": 93713,
+      "totalDownloads": 93782,
       "monthlyDownloads": [
         {
-          "month": "2025-11",
-          "downloads": 1540
-        },
-        {
           "month": "2025-12",
-          "downloads": 4308
+          "downloads": 5689
         },
         {
           "month": "2026-01",
-          "downloads": 4228
+          "downloads": 4440
         },
         {
           "month": "2026-02",
-          "downloads": 5581
+          "downloads": 5439
         },
         {
           "month": "2026-03",
-          "downloads": 7819
+          "downloads": 8113
         },
         {
           "month": "2026-04",
-          "downloads": 7623
+          "downloads": 7247
         },
         {
           "month": "2026-05",
-          "downloads": 10445
+          "downloads": 8197
         },
         {
           "month": "2026-06",
-          "downloads": 9940
+          "downloads": 12914
         },
         {
           "month": "2026-07",
-          "downloads": 10257
+          "downloads": 9966
         },
         {
           "month": "2026-08",
-          "downloads": 13086
+          "downloads": 13117
         },
         {
           "month": "2026-09",
-          "downloads": 10165
+          "downloads": 10149
         },
         {
           "month": "2026-10",
-          "downloads": 8721
+          "downloads": 8511
         }
       ],
-      "momGrowthPct": -14.205607476635516,
+      "momGrowthPct": -16.1395211350872,
       "isGrowing": false,
       "stars": 21,
       "description": "A Flutter package to generate adaptive golden files during widget tests.",
@@ -2893,58 +2889,54 @@
     },
     {
       "name": "theodo_analysis",
-      "totalDownloads": 27537,
+      "totalDownloads": 27501,
       "monthlyDownloads": [
         {
-          "month": "2025-11",
-          "downloads": 632
-        },
-        {
           "month": "2025-12",
-          "downloads": 1487
+          "downloads": 2039
         },
         {
           "month": "2026-01",
-          "downloads": 650
+          "downloads": 662
         },
         {
           "month": "2026-02",
-          "downloads": 769
+          "downloads": 789
         },
         {
           "month": "2026-03",
-          "downloads": 2233
+          "downloads": 2325
         },
         {
           "month": "2026-04",
-          "downloads": 3104
+          "downloads": 2966
         },
         {
           "month": "2026-05",
-          "downloads": 4007
+          "downloads": 2972
         },
         {
           "month": "2026-06",
-          "downloads": 3849
+          "downloads": 5015
         },
         {
           "month": "2026-07",
-          "downloads": 2750
+          "downloads": 2648
         },
         {
           "month": "2026-08",
-          "downloads": 2951
+          "downloads": 3107
         },
         {
           "month": "2026-09",
-          "downloads": 3028
+          "downloads": 2991
         },
         {
           "month": "2026-10",
-          "downloads": 2077
+          "downloads": 1987
         }
       ],
-      "momGrowthPct": -31.406869220607664,
+      "momGrowthPct": -33.567368772985624,
       "isGrowing": false,
       "stars": 2,
       "description": "Lint and dcm rules for Dart and Flutter used internally at Theodo Apps.",
@@ -3067,63 +3059,6 @@
       "publishedAt": "2025-09-11T15:52:07.072282Z"
     },
     {
-      "name": "http_cache_mmkv_store",
-      "totalDownloads": 4776,
-      "monthlyDownloads": [
-        {
-          "month": "2025-12",
-          "downloads": 38
-        },
-        {
-          "month": "2026-01",
-          "downloads": 23
-        },
-        {
-          "month": "2026-02",
-          "downloads": 69
-        },
-        {
-          "month": "2026-03",
-          "downloads": 104
-        },
-        {
-          "month": "2026-04",
-          "downloads": 63
-        },
-        {
-          "month": "2026-05",
-          "downloads": 78
-        },
-        {
-          "month": "2026-06",
-          "downloads": 1121
-        },
-        {
-          "month": "2026-07",
-          "downloads": 1868
-        },
-        {
-          "month": "2026-08",
-          "downloads": 504
-        },
-        {
-          "month": "2026-09",
-          "downloads": 195
-        },
-        {
-          "month": "2026-10",
-          "downloads": 713
-        }
-      ],
-      "momGrowthPct": 265.64102564102564,
-      "isGrowing": true,
-      "stars": 156,
-      "description": "A DB cache store implementation with mmkv for dio_cache_interceptor and http_cache_client packages.",
-      "notFound": false,
-      "ecosystem": "pub",
-      "publishedAt": "2025-06-09T14:32:34.666856Z"
-    },
-    {
       "name": "riverpod_community_mutation",
       "totalDownloads": 3003,
       "monthlyDownloads": [
@@ -3179,6 +3114,63 @@
       "notFound": false,
       "ecosystem": "pub",
       "publishedAt": "2025-05-22T13:02:37.162979Z"
+    },
+    {
+      "name": "http_cache_mmkv_store",
+      "totalDownloads": 4776,
+      "monthlyDownloads": [
+        {
+          "month": "2025-12",
+          "downloads": 38
+        },
+        {
+          "month": "2026-01",
+          "downloads": 23
+        },
+        {
+          "month": "2026-02",
+          "downloads": 69
+        },
+        {
+          "month": "2026-03",
+          "downloads": 104
+        },
+        {
+          "month": "2026-04",
+          "downloads": 63
+        },
+        {
+          "month": "2026-05",
+          "downloads": 78
+        },
+        {
+          "month": "2026-06",
+          "downloads": 1121
+        },
+        {
+          "month": "2026-07",
+          "downloads": 1868
+        },
+        {
+          "month": "2026-08",
+          "downloads": 504
+        },
+        {
+          "month": "2026-09",
+          "downloads": 195
+        },
+        {
+          "month": "2026-10",
+          "downloads": 713
+        }
+      ],
+      "momGrowthPct": 265.64102564102564,
+      "isGrowing": true,
+      "stars": 156,
+      "description": "A DB cache store implementation with mmkv for dio_cache_interceptor and http_cache_client packages.",
+      "notFound": false,
+      "ecosystem": "pub",
+      "publishedAt": "2025-06-09T14:32:34.666856Z"
     },
     {
       "name": "flutter_milibris",
@@ -3239,15 +3231,11 @@
     },
     {
       "name": "flutter_reach_five",
-      "totalDownloads": 9012,
+      "totalDownloads": 8994,
       "monthlyDownloads": [
         {
-          "month": "2025-11",
-          "downloads": 396
-        },
-        {
           "month": "2025-12",
-          "downloads": 980
+          "downloads": 1325
         },
         {
           "month": "2026-01",
@@ -3259,38 +3247,38 @@
         },
         {
           "month": "2026-03",
-          "downloads": 389
+          "downloads": 393
         },
         {
           "month": "2026-04",
-          "downloads": 401
+          "downloads": 422
         },
         {
           "month": "2026-05",
-          "downloads": 627
+          "downloads": 284
         },
         {
           "month": "2026-06",
-          "downloads": 1716
+          "downloads": 2146
         },
         {
           "month": "2026-07",
-          "downloads": 833
+          "downloads": 721
         },
         {
           "month": "2026-08",
-          "downloads": 1119
+          "downloads": 1170
         },
         {
           "month": "2026-09",
-          "downloads": 1234
+          "downloads": 1221
         },
         {
           "month": "2026-10",
-          "downloads": 791
+          "downloads": 786
         }
       ],
-      "momGrowthPct": -35.899513776337116,
+      "momGrowthPct": -35.62653562653563,
       "isGrowing": false,
       "stars": 3,
       "description": "This package allows you to use the methods from the reachFive android and ios native sdks in Flutter",
