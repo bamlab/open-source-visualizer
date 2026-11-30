@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:04:52.303Z",
+  "generatedAt": "2026-11-30T03:11:19.392Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -2889,11 +2889,11 @@
     },
     {
       "name": "theodo_analysis",
-      "totalDownloads": 27501,
+      "totalDownloads": 27475,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 2039
+          "downloads": 2009
         },
         {
           "month": "2026-01",
@@ -2901,23 +2901,23 @@
         },
         {
           "month": "2026-02",
-          "downloads": 789
+          "downloads": 842
         },
         {
           "month": "2026-03",
-          "downloads": 2325
+          "downloads": 2278
         },
         {
           "month": "2026-04",
-          "downloads": 2966
+          "downloads": 2960
         },
         {
           "month": "2026-05",
-          "downloads": 2972
+          "downloads": 2974
         },
         {
           "month": "2026-06",
-          "downloads": 5015
+          "downloads": 5013
         },
         {
           "month": "2026-07",
@@ -2925,18 +2925,18 @@
         },
         {
           "month": "2026-08",
-          "downloads": 3107
+          "downloads": 2317
         },
         {
           "month": "2026-09",
-          "downloads": 2991
+          "downloads": 3782
         },
         {
           "month": "2026-10",
-          "downloads": 1987
+          "downloads": 1990
         }
       ],
-      "momGrowthPct": -33.567368772985624,
+      "momGrowthPct": -47.3823373876256,
       "isGrowing": false,
       "stars": 2,
       "description": "Lint and dcm rules for Dart and Flutter used internally at Theodo Apps.",
@@ -3190,38 +3190,38 @@
         },
         {
           "month": "2026-03",
-          "downloads": 852
+          "downloads": 866
         },
         {
           "month": "2026-04",
-          "downloads": 2574
+          "downloads": 2560
         },
         {
           "month": "2026-05",
-          "downloads": 2691
+          "downloads": 2701
         },
         {
           "month": "2026-06",
-          "downloads": 3810
+          "downloads": 3800
         },
         {
           "month": "2026-07",
-          "downloads": 1885
+          "downloads": 1886
         },
         {
           "month": "2026-08",
-          "downloads": 1687
+          "downloads": 1291
         },
         {
           "month": "2026-09",
-          "downloads": 1456
+          "downloads": 1851
         },
         {
           "month": "2026-10",
           "downloads": 812
         }
       ],
-      "momGrowthPct": -44.230769230769226,
+      "momGrowthPct": -56.13182063749325,
       "isGrowing": false,
       "stars": 1,
       "description": "A Flutter plugin that bridges Milibris SDKs, enabling encrypted archive",
@@ -3288,11 +3288,11 @@
     },
     {
       "name": "flutter_lyra",
-      "totalDownloads": 8499,
+      "totalDownloads": 8470,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 1349
+          "downloads": 1319
         },
         {
           "month": "2026-01",
@@ -3304,11 +3304,11 @@
         },
         {
           "month": "2026-03",
-          "downloads": 652
+          "downloads": 653
         },
         {
           "month": "2026-04",
-          "downloads": 279
+          "downloads": 278
         },
         {
           "month": "2026-05",
@@ -3316,26 +3316,26 @@
         },
         {
           "month": "2026-06",
-          "downloads": 1332
+          "downloads": 1362
         },
         {
           "month": "2026-07",
-          "downloads": 714
+          "downloads": 684
         },
         {
           "month": "2026-08",
-          "downloads": 1109
+          "downloads": 818
         },
         {
           "month": "2026-09",
-          "downloads": 1235
+          "downloads": 1526
         },
         {
           "month": "2026-10",
-          "downloads": 1017
+          "downloads": 1018
         }
       ],
-      "momGrowthPct": -17.65182186234818,
+      "momGrowthPct": -33.28964613368283,
       "isGrowing": false,
       "stars": 4,
       "description": "This package allows you to use the methods from the lyra android and ios native sdks in Flutter",
@@ -3438,18 +3438,18 @@
         },
         {
           "month": "2026-08",
-          "downloads": 38
+          "downloads": 31
         },
         {
           "month": "2026-09",
-          "downloads": 25
+          "downloads": 32
         },
         {
           "month": "2026-10",
           "downloads": 17
         }
       ],
-      "momGrowthPct": -32,
+      "momGrowthPct": -46.875,
       "isGrowing": false,
       "stars": 1,
       "description": "Easily keep your state in the url when using go_router in Flutter",
