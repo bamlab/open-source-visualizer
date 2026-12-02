@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:04:38.834Z",
+  "generatedAt": "2026-12-02T06:03:59.617Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -2836,58 +2836,58 @@
     },
     {
       "name": "adaptive_test",
-      "totalDownloads": 102646,
+      "totalDownloads": 102846,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 5694
+          "downloads": 5170
         },
         {
           "month": "2026-01",
-          "downloads": 4457
+          "downloads": 4954
         },
         {
           "month": "2026-02",
-          "downloads": 5487
+          "downloads": 5500
         },
         {
           "month": "2026-03",
-          "downloads": 6066
+          "downloads": 6147
         },
         {
           "month": "2026-04",
-          "downloads": 9241
+          "downloads": 9387
         },
         {
           "month": "2026-05",
-          "downloads": 8194
+          "downloads": 8180
         },
         {
           "month": "2026-06",
-          "downloads": 9943
+          "downloads": 9999
         },
         {
           "month": "2026-07",
-          "downloads": 12947
+          "downloads": 12972
         },
         {
           "month": "2026-08",
-          "downloads": 10678
+          "downloads": 10618
         },
         {
           "month": "2026-09",
-          "downloads": 12799
+          "downloads": 9963
         },
         {
           "month": "2026-10",
-          "downloads": 8325
+          "downloads": 11235
         },
         {
           "month": "2026-11",
-          "downloads": 8815
+          "downloads": 8721
         }
       ],
-      "momGrowthPct": 5.885885885885886,
+      "momGrowthPct": -22.376502002670225,
       "isGrowing": false,
       "stars": 21,
       "description": "A Flutter package to generate adaptive golden files during widget tests.",
@@ -3141,23 +3141,23 @@
     },
     {
       "name": "http_cache_mmkv_store",
-      "totalDownloads": 5343,
+      "totalDownloads": 5381,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 40
+          "downloads": 32
         },
         {
           "month": "2026-01",
-          "downloads": 24
+          "downloads": 30
         },
         {
           "month": "2026-02",
-          "downloads": 68
+          "downloads": 69
         },
         {
           "month": "2026-03",
-          "downloads": 83
+          "downloads": 84
         },
         {
           "month": "2026-04",
@@ -3165,34 +3165,34 @@
         },
         {
           "month": "2026-05",
-          "downloads": 77
+          "downloads": 76
         },
         {
           "month": "2026-06",
-          "downloads": 612
+          "downloads": 788
         },
         {
           "month": "2026-07",
-          "downloads": 2374
+          "downloads": 2270
         },
         {
           "month": "2026-08",
-          "downloads": 493
+          "downloads": 422
         },
         {
           "month": "2026-09",
-          "downloads": 204
+          "downloads": 129
         },
         {
           "month": "2026-10",
-          "downloads": 715
+          "downloads": 836
         },
         {
           "month": "2026-11",
-          "downloads": 568
+          "downloads": 560
         }
       ],
-      "momGrowthPct": -20.55944055944056,
+      "momGrowthPct": -33.014354066985646,
       "isGrowing": false,
       "stars": 156,
       "description": "A DB cache store implementation with mmkv for dio_cache_interceptor and http_cache_client packages.",
@@ -3202,7 +3202,7 @@
     },
     {
       "name": "flutter_milibris",
-      "totalDownloads": 16504,
+      "totalDownloads": 16544,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3218,42 +3218,42 @@
         },
         {
           "month": "2026-03",
-          "downloads": 216
+          "downloads": 309
         },
         {
           "month": "2026-04",
-          "downloads": 3212
+          "downloads": 3218
         },
         {
           "month": "2026-05",
-          "downloads": 2720
+          "downloads": 2782
         },
         {
           "month": "2026-06",
-          "downloads": 3245
+          "downloads": 3264
         },
         {
           "month": "2026-07",
-          "downloads": 2428
+          "downloads": 2325
         },
         {
           "month": "2026-08",
-          "downloads": 1287
+          "downloads": 1282
         },
         {
           "month": "2026-09",
-          "downloads": 1851
+          "downloads": 1596
         },
         {
           "month": "2026-10",
-          "downloads": 817
+          "downloads": 1040
         },
         {
           "month": "2026-11",
           "downloads": 728
         }
       ],
-      "momGrowthPct": -10.893512851897185,
+      "momGrowthPct": -30,
       "isGrowing": false,
       "stars": 1,
       "description": "A Flutter plugin that bridges Milibris SDKs, enabling encrypted archive",
@@ -3263,58 +3263,58 @@
     },
     {
       "name": "flutter_reach_five",
-      "totalDownloads": 9699,
+      "totalDownloads": 9677,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 1325
+          "downloads": 1269
         },
         {
           "month": "2026-01",
-          "downloads": 229
+          "downloads": 280
         },
         {
           "month": "2026-02",
-          "downloads": 316
+          "downloads": 295
         },
         {
           "month": "2026-03",
-          "downloads": 288
+          "downloads": 299
         },
         {
           "month": "2026-04",
-          "downloads": 510
+          "downloads": 501
         },
         {
           "month": "2026-05",
-          "downloads": 286
+          "downloads": 320
         },
         {
           "month": "2026-06",
-          "downloads": 1769
+          "downloads": 1805
         },
         {
           "month": "2026-07",
-          "downloads": 1095
+          "downloads": 1053
         },
         {
           "month": "2026-08",
-          "downloads": 877
+          "downloads": 865
         },
         {
           "month": "2026-09",
-          "downloads": 1550
+          "downloads": 1224
         },
         {
           "month": "2026-10",
-          "downloads": 781
+          "downloads": 1165
         },
         {
           "month": "2026-11",
-          "downloads": 673
+          "downloads": 601
         }
       ],
-      "momGrowthPct": -13.828425096030731,
+      "momGrowthPct": -48.412017167381975,
       "isGrowing": false,
       "stars": 3,
       "description": "This package allows you to use the methods from the reachFive android and ios native sdks in Flutter",
@@ -3446,7 +3446,7 @@
     },
     {
       "name": "go_router_url_watcher",
-      "totalDownloads": 243,
+      "totalDownloads": 245,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3474,11 +3474,11 @@
         },
         {
           "month": "2026-06",
-          "downloads": 107
+          "downloads": 109
         },
         {
           "month": "2026-07",
-          "downloads": 44
+          "downloads": 42
         },
         {
           "month": "2026-08",
@@ -3486,18 +3486,18 @@
         },
         {
           "month": "2026-09",
-          "downloads": 30
+          "downloads": 25
         },
         {
           "month": "2026-10",
-          "downloads": 16
+          "downloads": 22
         },
         {
           "month": "2026-11",
-          "downloads": 14
+          "downloads": 15
         }
       ],
-      "momGrowthPct": -12.5,
+      "momGrowthPct": -31.818181818181817,
       "isGrowing": false,
       "stars": 1,
       "description": "Easily keep your state in the url when using go_router in Flutter",
