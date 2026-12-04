@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T06:02:47.557Z",
+  "generatedAt": "2026-12-04T12:02:44.729Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
-      "totalDownloads": 6278164,
+      "totalDownloads": 6313630,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -87,7 +87,7 @@
     },
     {
       "name": "@bam.tech/react-navigation-visualizer-dev-plugin",
-      "totalDownloads": 1505471,
+      "totalDownloads": 1511197,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -171,7 +171,7 @@
     },
     {
       "name": "@bam.tech/react-native-app-security",
-      "totalDownloads": 652609,
+      "totalDownloads": 655496,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -255,7 +255,7 @@
     },
     {
       "name": "@bam.tech/react-native-make",
-      "totalDownloads": 448958,
+      "totalDownloads": 449787,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -339,7 +339,7 @@
     },
     {
       "name": "@bam.tech/eslint-plugin",
-      "totalDownloads": 163279,
+      "totalDownloads": 163643,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -423,7 +423,7 @@
     },
     {
       "name": "@bam.tech/react-native-config",
-      "totalDownloads": 73109,
+      "totalDownloads": 73123,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -507,7 +507,7 @@
     },
     {
       "name": "@bam.tech/react-native-keyevent-expo-config-plugin",
-      "totalDownloads": 62245,
+      "totalDownloads": 62459,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -591,7 +591,7 @@
     },
     {
       "name": "@bam.tech/lrud",
-      "totalDownloads": 145799,
+      "totalDownloads": 146652,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -675,7 +675,7 @@
     },
     {
       "name": "@bam.tech/flow-navigator",
-      "totalDownloads": 108297,
+      "totalDownloads": 108514,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -759,7 +759,7 @@
     },
     {
       "name": "@bam.tech/react-native-graphql-transformer",
-      "totalDownloads": 33165,
+      "totalDownloads": 33189,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -843,7 +843,7 @@
     },
     {
       "name": "@bam.tech/tanstack-query-detect-waterfall",
-      "totalDownloads": 18971,
+      "totalDownloads": 19075,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -927,7 +927,7 @@
     },
     {
       "name": "@bam.tech/react-native-batch",
-      "totalDownloads": 14074,
+      "totalDownloads": 14077,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1011,7 +1011,7 @@
     },
     {
       "name": "react-native-performance",
-      "totalDownloads": 15954719,
+      "totalDownloads": 16011918,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1088,14 +1088,14 @@
       ],
       "momGrowthPct": 24.274658301129598,
       "isGrowing": true,
-      "stars": 1061,
+      "stars": 1062,
       "description": "Measure React Native performance",
       "notFound": false,
       "ecosystem": "npm"
     },
     {
       "name": "react-native-image-resizer",
-      "totalDownloads": 2929692,
+      "totalDownloads": 2940316,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1179,7 +1179,7 @@
     },
     {
       "name": "react-native-hide-with-keyboard",
-      "totalDownloads": 136061,
+      "totalDownloads": 136403,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1263,7 +1263,7 @@
     },
     {
       "name": "react-native-image-header-scroll-view",
-      "totalDownloads": 167468,
+      "totalDownloads": 167712,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1347,7 +1347,7 @@
     },
     {
       "name": "generator-rn-toolbox",
-      "totalDownloads": 105089,
+      "totalDownloads": 105134,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1431,7 +1431,7 @@
     },
     {
       "name": "react-native-make",
-      "totalDownloads": 76404,
+      "totalDownloads": 76564,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1515,7 +1515,7 @@
     },
     {
       "name": "redux-enhancer-react-native-appstate",
-      "totalDownloads": 94012,
+      "totalDownloads": 94180,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1599,7 +1599,7 @@
     },
     {
       "name": "react-tv-space-navigation",
-      "totalDownloads": 138672,
+      "totalDownloads": 139519,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1683,7 +1683,7 @@
     },
     {
       "name": "react-native-formik",
-      "totalDownloads": 182332,
+      "totalDownloads": 182874,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2019,7 +2019,7 @@
     },
     {
       "name": "react-redux-toolbox",
-      "totalDownloads": 37570,
+      "totalDownloads": 37666,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2103,7 +2103,7 @@
     },
     {
       "name": "react-native-debugger-utils",
-      "totalDownloads": 287,
+      "totalDownloads": 288,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2355,7 +2355,7 @@
     },
     {
       "name": "generator-module-react-native",
-      "totalDownloads": 323,
+      "totalDownloads": 324,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2439,7 +2439,7 @@
     },
     {
       "name": "devicelab-bot",
-      "totalDownloads": 372,
+      "totalDownloads": 373,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2523,7 +2523,7 @@
     },
     {
       "name": "react-native-numberpicker-dialog",
-      "totalDownloads": 2164,
+      "totalDownloads": 2189,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2691,7 +2691,7 @@
     },
     {
       "name": "react-native-text-input",
-      "totalDownloads": 467,
+      "totalDownloads": 468,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2897,58 +2897,58 @@
     },
     {
       "name": "theodo_analysis",
-      "totalDownloads": 29592,
+      "totalDownloads": 29591,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 1721
+          "downloads": 1640
         },
         {
           "month": "2026-01",
-          "downloads": 775
+          "downloads": 804
         },
         {
           "month": "2026-02",
-          "downloads": 938
+          "downloads": 1074
         },
         {
           "month": "2026-03",
-          "downloads": 1599
+          "downloads": 1583
         },
         {
           "month": "2026-04",
-          "downloads": 3187
+          "downloads": 3210
         },
         {
           "month": "2026-05",
-          "downloads": 3780
+          "downloads": 3817
         },
         {
           "month": "2026-06",
-          "downloads": 3989
+          "downloads": 4025
         },
         {
           "month": "2026-07",
-          "downloads": 3303
+          "downloads": 2768
         },
         {
           "month": "2026-08",
-          "downloads": 2483
+          "downloads": 2821
         },
         {
           "month": "2026-09",
-          "downloads": 3001
+          "downloads": 3065
         },
         {
           "month": "2026-10",
-          "downloads": 2732
+          "downloads": 2648
         },
         {
           "month": "2026-11",
-          "downloads": 2084
+          "downloads": 2136
         }
       ],
-      "momGrowthPct": -23.718887262079065,
+      "momGrowthPct": -19.335347432024168,
       "isGrowing": false,
       "stars": 2,
       "description": "Lint and dcm rules for Dart and Flutter used internally at Theodo Apps.",
