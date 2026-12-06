@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:01:54.982Z",
+  "generatedAt": "2026-12-06T18:01:23.260Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -3201,67 +3201,6 @@
       "publishedAt": "2025-06-09T14:32:34.666856Z"
     },
     {
-      "name": "flutter_milibris",
-      "totalDownloads": 16630,
-      "monthlyDownloads": [
-        {
-          "month": "2025-12",
-          "downloads": 0
-        },
-        {
-          "month": "2026-01",
-          "downloads": 0
-        },
-        {
-          "month": "2026-02",
-          "downloads": 0
-        },
-        {
-          "month": "2026-03",
-          "downloads": 852
-        },
-        {
-          "month": "2026-04",
-          "downloads": 2574
-        },
-        {
-          "month": "2026-05",
-          "downloads": 2691
-        },
-        {
-          "month": "2026-06",
-          "downloads": 3810
-        },
-        {
-          "month": "2026-07",
-          "downloads": 1885
-        },
-        {
-          "month": "2026-08",
-          "downloads": 1687
-        },
-        {
-          "month": "2026-09",
-          "downloads": 1456
-        },
-        {
-          "month": "2026-10",
-          "downloads": 812
-        },
-        {
-          "month": "2026-11",
-          "downloads": 863
-        }
-      ],
-      "momGrowthPct": 6.280788177339902,
-      "isGrowing": false,
-      "stars": 1,
-      "description": "A Flutter plugin that bridges Milibris SDKs, enabling encrypted archive",
-      "notFound": false,
-      "ecosystem": "pub",
-      "publishedAt": "2026-03-23T17:17:27.908343Z"
-    },
-    {
       "name": "flutter_reach_five",
       "totalDownloads": 9594,
       "monthlyDownloads": [
@@ -3321,6 +3260,67 @@
       "notFound": false,
       "ecosystem": "pub",
       "publishedAt": "2022-10-07T15:53:56.220179Z"
+    },
+    {
+      "name": "flutter_milibris",
+      "totalDownloads": 16630,
+      "monthlyDownloads": [
+        {
+          "month": "2025-12",
+          "downloads": 0
+        },
+        {
+          "month": "2026-01",
+          "downloads": 0
+        },
+        {
+          "month": "2026-02",
+          "downloads": 0
+        },
+        {
+          "month": "2026-03",
+          "downloads": 852
+        },
+        {
+          "month": "2026-04",
+          "downloads": 2574
+        },
+        {
+          "month": "2026-05",
+          "downloads": 2691
+        },
+        {
+          "month": "2026-06",
+          "downloads": 3810
+        },
+        {
+          "month": "2026-07",
+          "downloads": 1885
+        },
+        {
+          "month": "2026-08",
+          "downloads": 1687
+        },
+        {
+          "month": "2026-09",
+          "downloads": 1456
+        },
+        {
+          "month": "2026-10",
+          "downloads": 812
+        },
+        {
+          "month": "2026-11",
+          "downloads": 863
+        }
+      ],
+      "momGrowthPct": 6.280788177339902,
+      "isGrowing": false,
+      "stars": 1,
+      "description": "A Flutter plugin that bridges Milibris SDKs, enabling encrypted archive",
+      "notFound": false,
+      "ecosystem": "pub",
+      "publishedAt": "2026-03-23T17:17:27.908343Z"
     },
     {
       "name": "flutter_lyra",
