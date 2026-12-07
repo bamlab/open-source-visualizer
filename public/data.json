@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:04:29.104Z",
+  "generatedAt": "2026-12-07T03:10:57.443Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -3202,7 +3202,7 @@
     },
     {
       "name": "flutter_reach_five",
-      "totalDownloads": 9594,
+      "totalDownloads": 9305,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3214,19 +3214,19 @@
         },
         {
           "month": "2026-02",
-          "downloads": 297
+          "downloads": 317
         },
         {
           "month": "2026-03",
-          "downloads": 393
+          "downloads": 374
         },
         {
           "month": "2026-04",
-          "downloads": 422
+          "downloads": 424
         },
         {
           "month": "2026-05",
-          "downloads": 284
+          "downloads": 281
         },
         {
           "month": "2026-06",
@@ -3234,27 +3234,27 @@
         },
         {
           "month": "2026-07",
-          "downloads": 721
+          "downloads": 722
         },
         {
           "month": "2026-08",
-          "downloads": 1170
+          "downloads": 876
         },
         {
           "month": "2026-09",
-          "downloads": 1221
+          "downloads": 1549
         },
         {
           "month": "2026-10",
-          "downloads": 786
+          "downloads": 751
         },
         {
           "month": "2026-11",
-          "downloads": 990
+          "downloads": 701
         }
       ],
-      "momGrowthPct": 25.954198473282442,
-      "isGrowing": true,
+      "momGrowthPct": -6.657789613848203,
+      "isGrowing": false,
       "stars": 3,
       "description": "This package allows you to use the methods from the reachFive android and ios native sdks in Flutter",
       "notFound": false,
@@ -3324,7 +3324,7 @@
     },
     {
       "name": "flutter_lyra",
-      "totalDownloads": 8969,
+      "totalDownloads": 8722,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3340,11 +3340,11 @@
         },
         {
           "month": "2026-03",
-          "downloads": 652
+          "downloads": 653
         },
         {
           "month": "2026-04",
-          "downloads": 279
+          "downloads": 278
         },
         {
           "month": "2026-05",
@@ -3352,30 +3352,30 @@
         },
         {
           "month": "2026-06",
-          "downloads": 1332
+          "downloads": 1362
         },
         {
           "month": "2026-07",
-          "downloads": 714
+          "downloads": 684
         },
         {
           "month": "2026-08",
-          "downloads": 1109
+          "downloads": 818
         },
         {
           "month": "2026-09",
-          "downloads": 1235
+          "downloads": 1526
         },
         {
           "month": "2026-10",
-          "downloads": 1017
+          "downloads": 1018
         },
         {
           "month": "2026-11",
-          "downloads": 897
+          "downloads": 649
         }
       ],
-      "momGrowthPct": -11.799410029498524,
+      "momGrowthPct": -36.2475442043222,
       "isGrowing": false,
       "stars": 4,
       "description": "This package allows you to use the methods from the lyra android and ios native sdks in Flutter",
@@ -3446,7 +3446,7 @@
     },
     {
       "name": "go_router_url_watcher",
-      "totalDownloads": 250,
+      "totalDownloads": 243,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3482,11 +3482,11 @@
         },
         {
           "month": "2026-08",
-          "downloads": 38
+          "downloads": 31
         },
         {
           "month": "2026-09",
-          "downloads": 25
+          "downloads": 32
         },
         {
           "month": "2026-10",
@@ -3494,11 +3494,11 @@
         },
         {
           "month": "2026-11",
-          "downloads": 22
+          "downloads": 15
         }
       ],
-      "momGrowthPct": 29.411764705882355,
-      "isGrowing": true,
+      "momGrowthPct": -11.76470588235294,
+      "isGrowing": false,
       "stars": 1,
       "description": "Easily keep your state in the url when using go_router in Flutter",
       "notFound": false,
