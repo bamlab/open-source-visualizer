@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:10:57.443Z",
+  "generatedAt": "2026-12-07T06:03:27.419Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -2775,58 +2775,58 @@
     },
     {
       "name": "riverpod_community_extensions",
-      "totalDownloads": 25600,
+      "totalDownloads": 25035,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 1200
+          "downloads": 1217
         },
         {
           "month": "2026-01",
-          "downloads": 754
+          "downloads": 739
         },
         {
           "month": "2026-02",
-          "downloads": 728
+          "downloads": 726
         },
         {
           "month": "2026-03",
-          "downloads": 1127
+          "downloads": 1208
         },
         {
           "month": "2026-04",
-          "downloads": 795
+          "downloads": 717
         },
         {
           "month": "2026-05",
-          "downloads": 2264
+          "downloads": 2269
         },
         {
           "month": "2026-06",
-          "downloads": 5225
+          "downloads": 5222
         },
         {
           "month": "2026-07",
-          "downloads": 2754
+          "downloads": 2749
         },
         {
           "month": "2026-08",
-          "downloads": 3387
+          "downloads": 2547
         },
         {
           "month": "2026-09",
-          "downloads": 2865
+          "downloads": 3705
         },
         {
           "month": "2026-10",
-          "downloads": 1839
+          "downloads": 1842
         },
         {
           "month": "2026-11",
-          "downloads": 2662
+          "downloads": 2094
         }
       ],
-      "momGrowthPct": 44.75258292550299,
+      "momGrowthPct": 13.680781758957655,
       "isGrowing": true,
       "stars": 9,
       "description": "Extends Riverpod ref types with additional helpers, to easily add common functionalities to your providers.",
@@ -2836,59 +2836,59 @@
     },
     {
       "name": "adaptive_test",
-      "totalDownloads": 103472,
+      "totalDownloads": 101091,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 4149
+          "downloads": 4155
         },
         {
           "month": "2026-01",
-          "downloads": 4440
+          "downloads": 4458
         },
         {
           "month": "2026-02",
-          "downloads": 5439
+          "downloads": 5434
         },
         {
           "month": "2026-03",
-          "downloads": 8113
+          "downloads": 8099
         },
         {
           "month": "2026-04",
-          "downloads": 7247
+          "downloads": 7249
         },
         {
           "month": "2026-05",
-          "downloads": 8197
+          "downloads": 8204
         },
         {
           "month": "2026-06",
-          "downloads": 12914
+          "downloads": 12950
         },
         {
           "month": "2026-07",
-          "downloads": 9966
+          "downloads": 9919
         },
         {
           "month": "2026-08",
-          "downloads": 13117
+          "downloads": 10663
         },
         {
           "month": "2026-09",
-          "downloads": 10149
+          "downloads": 12742
         },
         {
           "month": "2026-10",
-          "downloads": 8511
+          "downloads": 8403
         },
         {
           "month": "2026-11",
-          "downloads": 11230
+          "downloads": 8815
         }
       ],
-      "momGrowthPct": 31.946892257079075,
-      "isGrowing": true,
+      "momGrowthPct": 4.903010829465667,
+      "isGrowing": false,
       "stars": 21,
       "description": "A Flutter package to generate adaptive golden files during widget tests.",
       "notFound": false,
@@ -2897,7 +2897,7 @@
     },
     {
       "name": "theodo_analysis",
-      "totalDownloads": 29703,
+      "totalDownloads": 29085,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -2909,23 +2909,23 @@
         },
         {
           "month": "2026-02",
-          "downloads": 789
+          "downloads": 842
         },
         {
           "month": "2026-03",
-          "downloads": 2325
+          "downloads": 2278
         },
         {
           "month": "2026-04",
-          "downloads": 2966
+          "downloads": 2960
         },
         {
           "month": "2026-05",
-          "downloads": 2972
+          "downloads": 2974
         },
         {
           "month": "2026-06",
-          "downloads": 5015
+          "downloads": 5013
         },
         {
           "month": "2026-07",
@@ -2933,23 +2933,23 @@
         },
         {
           "month": "2026-08",
-          "downloads": 3107
+          "downloads": 2317
         },
         {
           "month": "2026-09",
-          "downloads": 2991
+          "downloads": 3782
         },
         {
           "month": "2026-10",
-          "downloads": 1987
+          "downloads": 1990
         },
         {
           "month": "2026-11",
-          "downloads": 2800
+          "downloads": 2178
         }
       ],
-      "momGrowthPct": 40.91595369904378,
-      "isGrowing": true,
+      "momGrowthPct": 9.447236180904522,
+      "isGrowing": false,
       "stars": 2,
       "description": "Lint and dcm rules for Dart and Flutter used internally at Theodo Apps.",
       "notFound": false,
@@ -2958,7 +2958,7 @@
     },
     {
       "name": "app_attest_integrity",
-      "totalDownloads": 6532,
+      "totalDownloads": 6201,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -2966,15 +2966,15 @@
         },
         {
           "month": "2026-01",
-          "downloads": 162
+          "downloads": 186
         },
         {
           "month": "2026-02",
-          "downloads": 121
+          "downloads": 98
         },
         {
           "month": "2026-03",
-          "downloads": 120
+          "downloads": 121
         },
         {
           "month": "2026-04",
@@ -2982,34 +2982,34 @@
         },
         {
           "month": "2026-05",
-          "downloads": 166
+          "downloads": 167
         },
         {
           "month": "2026-06",
-          "downloads": 379
+          "downloads": 390
         },
         {
           "month": "2026-07",
-          "downloads": 629
+          "downloads": 632
         },
         {
           "month": "2026-08",
-          "downloads": 546
+          "downloads": 436
         },
         {
           "month": "2026-09",
-          "downloads": 593
+          "downloads": 746
         },
         {
           "month": "2026-10",
-          "downloads": 1355
+          "downloads": 1341
         },
         {
           "month": "2026-11",
-          "downloads": 2324
+          "downloads": 1947
         }
       ],
-      "momGrowthPct": 71.5129151291513,
+      "momGrowthPct": 45.19015659955257,
       "isGrowing": true,
       "stars": 5,
       "description": "A Flutter plugin to assess an app integrity. Uses App attest on iOS and app Integrity on Android.",
@@ -3019,31 +3019,31 @@
     },
     {
       "name": "init",
-      "totalDownloads": 25472,
+      "totalDownloads": 25227,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 1052
+          "downloads": 1050
         },
         {
           "month": "2026-01",
-          "downloads": 509
+          "downloads": 515
         },
         {
           "month": "2026-02",
-          "downloads": 416
+          "downloads": 412
         },
         {
           "month": "2026-03",
-          "downloads": 1614
+          "downloads": 1615
         },
         {
           "month": "2026-04",
-          "downloads": 2892
+          "downloads": 2887
         },
         {
           "month": "2026-05",
-          "downloads": 2921
+          "downloads": 2923
         },
         {
           "month": "2026-06",
@@ -3051,15 +3051,15 @@
         },
         {
           "month": "2026-07",
-          "downloads": 2545
+          "downloads": 2544
         },
         {
           "month": "2026-08",
-          "downloads": 2795
+          "downloads": 2105
         },
         {
           "month": "2026-09",
-          "downloads": 2753
+          "downloads": 3442
         },
         {
           "month": "2026-10",
@@ -3067,10 +3067,10 @@
         },
         {
           "month": "2026-11",
-          "downloads": 1489
+          "downloads": 1248
         }
       ],
-      "momGrowthPct": -9.151921903599757,
+      "momGrowthPct": -23.856009762050032,
       "isGrowing": false,
       "stars": 1,
       "description": "Init widget to execute initialization methods declaratively",
@@ -3080,7 +3080,7 @@
     },
     {
       "name": "riverpod_community_mutation",
-      "totalDownloads": 3804,
+      "totalDownloads": 3574,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3092,11 +3092,11 @@
         },
         {
           "month": "2026-02",
-          "downloads": 481
+          "downloads": 483
         },
         {
           "month": "2026-03",
-          "downloads": 243
+          "downloads": 242
         },
         {
           "month": "2026-04",
@@ -3104,7 +3104,7 @@
         },
         {
           "month": "2026-05",
-          "downloads": 150
+          "downloads": 149
         },
         {
           "month": "2026-06",
@@ -3116,11 +3116,11 @@
         },
         {
           "month": "2026-08",
-          "downloads": 282
+          "downloads": 197
         },
         {
           "month": "2026-09",
-          "downloads": 220
+          "downloads": 305
         },
         {
           "month": "2026-10",
@@ -3128,10 +3128,10 @@
         },
         {
           "month": "2026-11",
-          "downloads": 883
+          "downloads": 653
         }
       ],
-      "momGrowthPct": 147.3389355742297,
+      "momGrowthPct": 82.91316526610645,
       "isGrowing": true,
       "stars": 3,
       "description": "A mutation implementation for the riverpod community - made by Theodo",
@@ -3141,11 +3141,11 @@
     },
     {
       "name": "http_cache_mmkv_store",
-      "totalDownloads": 5456,
+      "totalDownloads": 5337,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 29
+          "downloads": 30
         },
         {
           "month": "2026-01",
@@ -3153,23 +3153,23 @@
         },
         {
           "month": "2026-02",
-          "downloads": 69
+          "downloads": 68
         },
         {
           "month": "2026-03",
-          "downloads": 104
+          "downloads": 105
         },
         {
           "month": "2026-04",
-          "downloads": 63
+          "downloads": 64
         },
         {
           "month": "2026-05",
-          "downloads": 78
+          "downloads": 77
         },
         {
           "month": "2026-06",
-          "downloads": 1121
+          "downloads": 1120
         },
         {
           "month": "2026-07",
@@ -3177,22 +3177,22 @@
         },
         {
           "month": "2026-08",
-          "downloads": 504
+          "downloads": 494
         },
         {
           "month": "2026-09",
-          "downloads": 195
+          "downloads": 205
         },
         {
           "month": "2026-10",
-          "downloads": 713
+          "downloads": 715
         },
         {
           "month": "2026-11",
-          "downloads": 689
+          "downloads": 568
         }
       ],
-      "momGrowthPct": -3.3660589060308554,
+      "momGrowthPct": -20.55944055944056,
       "isGrowing": false,
       "stars": 156,
       "description": "A DB cache store implementation with mmkv for dio_cache_interceptor and http_cache_client packages.",
@@ -3263,7 +3263,7 @@
     },
     {
       "name": "flutter_milibris",
-      "totalDownloads": 16630,
+      "totalDownloads": 16499,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3279,31 +3279,31 @@
         },
         {
           "month": "2026-03",
-          "downloads": 852
+          "downloads": 866
         },
         {
           "month": "2026-04",
-          "downloads": 2574
+          "downloads": 2560
         },
         {
           "month": "2026-05",
-          "downloads": 2691
+          "downloads": 2701
         },
         {
           "month": "2026-06",
-          "downloads": 3810
+          "downloads": 3800
         },
         {
           "month": "2026-07",
-          "downloads": 1885
+          "downloads": 1886
         },
         {
           "month": "2026-08",
-          "downloads": 1687
+          "downloads": 1291
         },
         {
           "month": "2026-09",
-          "downloads": 1456
+          "downloads": 1851
         },
         {
           "month": "2026-10",
@@ -3311,10 +3311,10 @@
         },
         {
           "month": "2026-11",
-          "downloads": 863
+          "downloads": 732
         }
       ],
-      "momGrowthPct": 6.280788177339902,
+      "momGrowthPct": -9.852216748768473,
       "isGrowing": false,
       "stars": 1,
       "description": "A Flutter plugin that bridges Milibris SDKs, enabling encrypted archive",
@@ -3385,35 +3385,35 @@
     },
     {
       "name": "equatable_lint",
-      "totalDownloads": 1640,
+      "totalDownloads": 1589,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 247
+          "downloads": 245
         },
         {
           "month": "2026-01",
-          "downloads": 91
+          "downloads": 93
         },
         {
           "month": "2026-02",
-          "downloads": 148
+          "downloads": 146
         },
         {
           "month": "2026-03",
-          "downloads": 149
+          "downloads": 151
         },
         {
           "month": "2026-04",
-          "downloads": 96
+          "downloads": 94
         },
         {
           "month": "2026-05",
-          "downloads": 134
+          "downloads": 137
         },
         {
           "month": "2026-06",
-          "downloads": 173
+          "downloads": 170
         },
         {
           "month": "2026-07",
@@ -3421,23 +3421,23 @@
         },
         {
           "month": "2026-08",
-          "downloads": 135
+          "downloads": 124
         },
         {
           "month": "2026-09",
-          "downloads": 88
+          "downloads": 99
         },
         {
           "month": "2026-10",
-          "downloads": 72
+          "downloads": 84
         },
         {
           "month": "2026-11",
-          "downloads": 139
+          "downloads": 78
         }
       ],
-      "momGrowthPct": 93.05555555555556,
-      "isGrowing": true,
+      "momGrowthPct": -7.142857142857142,
+      "isGrowing": false,
       "stars": 6,
       "description": "This is a set of rules to make classes using Equatable more maintainable. We make sure here that every fields in an Equatable class is linked to the Equatable props getter.",
       "notFound": false,
