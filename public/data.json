@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T06:02:52.151Z",
+  "generatedAt": "2026-12-08T12:02:50.635Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
-      "totalDownloads": 6366520,
+      "totalDownloads": 6393126,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -87,7 +87,7 @@
     },
     {
       "name": "@bam.tech/react-navigation-visualizer-dev-plugin",
-      "totalDownloads": 1522915,
+      "totalDownloads": 1528914,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -171,7 +171,7 @@
     },
     {
       "name": "@bam.tech/react-native-app-security",
-      "totalDownloads": 661115,
+      "totalDownloads": 662824,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -255,7 +255,7 @@
     },
     {
       "name": "@bam.tech/react-native-make",
-      "totalDownloads": 449036,
+      "totalDownloads": 449717,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -339,7 +339,7 @@
     },
     {
       "name": "@bam.tech/eslint-plugin",
-      "totalDownloads": 163721,
+      "totalDownloads": 164284,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -423,7 +423,7 @@
     },
     {
       "name": "@bam.tech/react-native-config",
-      "totalDownloads": 72571,
+      "totalDownloads": 72598,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -507,7 +507,7 @@
     },
     {
       "name": "@bam.tech/react-native-keyevent-expo-config-plugin",
-      "totalDownloads": 62253,
+      "totalDownloads": 62461,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -591,7 +591,7 @@
     },
     {
       "name": "@bam.tech/lrud",
-      "totalDownloads": 147782,
+      "totalDownloads": 148118,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -675,7 +675,7 @@
     },
     {
       "name": "@bam.tech/flow-navigator",
-      "totalDownloads": 107380,
+      "totalDownloads": 108013,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -759,7 +759,7 @@
     },
     {
       "name": "@bam.tech/react-native-graphql-transformer",
-      "totalDownloads": 32934,
+      "totalDownloads": 32998,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -843,7 +843,7 @@
     },
     {
       "name": "@bam.tech/tanstack-query-detect-waterfall",
-      "totalDownloads": 19244,
+      "totalDownloads": 19296,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -927,7 +927,7 @@
     },
     {
       "name": "@bam.tech/react-native-batch",
-      "totalDownloads": 14158,
+      "totalDownloads": 14169,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1011,7 +1011,7 @@
     },
     {
       "name": "react-native-performance",
-      "totalDownloads": 16055741,
+      "totalDownloads": 16108912,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1095,7 +1095,7 @@
     },
     {
       "name": "react-native-image-resizer",
-      "totalDownloads": 2938484,
+      "totalDownloads": 2947467,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1179,7 +1179,7 @@
     },
     {
       "name": "react-native-hide-with-keyboard",
-      "totalDownloads": 136203,
+      "totalDownloads": 136630,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1263,7 +1263,7 @@
     },
     {
       "name": "react-native-image-header-scroll-view",
-      "totalDownloads": 168123,
+      "totalDownloads": 168407,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1347,7 +1347,7 @@
     },
     {
       "name": "generator-rn-toolbox",
-      "totalDownloads": 105266,
+      "totalDownloads": 105339,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1431,7 +1431,7 @@
     },
     {
       "name": "react-native-make",
-      "totalDownloads": 76343,
+      "totalDownloads": 76551,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1515,7 +1515,7 @@
     },
     {
       "name": "redux-enhancer-react-native-appstate",
-      "totalDownloads": 93894,
+      "totalDownloads": 94144,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1599,7 +1599,7 @@
     },
     {
       "name": "react-tv-space-navigation",
-      "totalDownloads": 140716,
+      "totalDownloads": 141051,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1683,7 +1683,7 @@
     },
     {
       "name": "react-native-formik",
-      "totalDownloads": 182333,
+      "totalDownloads": 182946,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1767,7 +1767,7 @@
     },
     {
       "name": "rn-camera-roll",
-      "totalDownloads": 683,
+      "totalDownloads": 685,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1851,7 +1851,7 @@
     },
     {
       "name": "react-native-braintree-payments-drop-in",
-      "totalDownloads": 2781,
+      "totalDownloads": 2785,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1935,7 +1935,7 @@
     },
     {
       "name": "react-native-form-idable",
-      "totalDownloads": 2161,
+      "totalDownloads": 2165,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2019,7 +2019,7 @@
     },
     {
       "name": "react-redux-toolbox",
-      "totalDownloads": 37492,
+      "totalDownloads": 37621,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2103,7 +2103,7 @@
     },
     {
       "name": "react-native-debugger-utils",
-      "totalDownloads": 289,
+      "totalDownloads": 295,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2187,7 +2187,7 @@
     },
     {
       "name": "redux-async-actions-factory",
-      "totalDownloads": 367,
+      "totalDownloads": 368,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2271,7 +2271,7 @@
     },
     {
       "name": "react-native-photo-guideline-grid",
-      "totalDownloads": 308,
+      "totalDownloads": 309,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2355,7 +2355,7 @@
     },
     {
       "name": "generator-module-react-native",
-      "totalDownloads": 326,
+      "totalDownloads": 329,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2439,7 +2439,7 @@
     },
     {
       "name": "devicelab-bot",
-      "totalDownloads": 375,
+      "totalDownloads": 376,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2523,7 +2523,7 @@
     },
     {
       "name": "react-native-numberpicker-dialog",
-      "totalDownloads": 2266,
+      "totalDownloads": 2287,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2607,7 +2607,7 @@
     },
     {
       "name": "cordova-camera-roll",
-      "totalDownloads": 255,
+      "totalDownloads": 256,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2691,7 +2691,7 @@
     },
     {
       "name": "react-native-text-input",
-      "totalDownloads": 470,
+      "totalDownloads": 471,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2897,58 +2897,58 @@
     },
     {
       "name": "theodo_analysis",
-      "totalDownloads": 29085,
+      "totalDownloads": 29088,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 1441
+          "downloads": 1442
         },
         {
           "month": "2026-01",
-          "downloads": 662
+          "downloads": 661
         },
         {
           "month": "2026-02",
-          "downloads": 842
+          "downloads": 869
         },
         {
           "month": "2026-03",
-          "downloads": 2278
+          "downloads": 1580
         },
         {
           "month": "2026-04",
-          "downloads": 2960
+          "downloads": 3631
         },
         {
           "month": "2026-05",
-          "downloads": 2974
+          "downloads": 2979
         },
         {
           "month": "2026-06",
-          "downloads": 5013
+          "downloads": 4132
         },
         {
           "month": "2026-07",
-          "downloads": 2648
+          "downloads": 3524
         },
         {
           "month": "2026-08",
-          "downloads": 2317
+          "downloads": 2320
         },
         {
           "month": "2026-09",
-          "downloads": 3782
+          "downloads": 3780
         },
         {
           "month": "2026-10",
-          "downloads": 1990
+          "downloads": 1995
         },
         {
           "month": "2026-11",
-          "downloads": 2178
+          "downloads": 2175
         }
       ],
-      "momGrowthPct": 9.447236180904522,
+      "momGrowthPct": 9.022556390977442,
       "isGrowing": false,
       "stars": 2,
       "description": "Lint and dcm rules for Dart and Flutter used internally at Theodo Apps.",
@@ -3019,47 +3019,47 @@
     },
     {
       "name": "init",
-      "totalDownloads": 25227,
+      "totalDownloads": 25225,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 1050
+          "downloads": 1044
         },
         {
           "month": "2026-01",
-          "downloads": 515
+          "downloads": 520
         },
         {
           "month": "2026-02",
-          "downloads": 412
+          "downloads": 408
         },
         {
           "month": "2026-03",
-          "downloads": 1615
+          "downloads": 938
         },
         {
           "month": "2026-04",
-          "downloads": 2887
+          "downloads": 3564
         },
         {
           "month": "2026-05",
-          "downloads": 2923
+          "downloads": 2925
         },
         {
           "month": "2026-06",
-          "downloads": 4847
+          "downloads": 3991
         },
         {
           "month": "2026-07",
-          "downloads": 2544
+          "downloads": 3394
         },
         {
           "month": "2026-08",
-          "downloads": 2105
+          "downloads": 2109
         },
         {
           "month": "2026-09",
-          "downloads": 3442
+          "downloads": 3439
         },
         {
           "month": "2026-10",
@@ -3067,10 +3067,10 @@
         },
         {
           "month": "2026-11",
-          "downloads": 1248
+          "downloads": 1254
         }
       ],
-      "momGrowthPct": -23.856009762050032,
+      "momGrowthPct": -23.48993288590604,
       "isGrowing": false,
       "stars": 1,
       "description": "Init widget to execute initialization methods declaratively",
@@ -3141,15 +3141,15 @@
     },
     {
       "name": "http_cache_mmkv_store",
-      "totalDownloads": 5337,
+      "totalDownloads": 5334,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 30
+          "downloads": 31
         },
         {
           "month": "2026-01",
-          "downloads": 23
+          "downloads": 24
         },
         {
           "month": "2026-02",
@@ -3157,11 +3157,11 @@
         },
         {
           "month": "2026-03",
-          "downloads": 105
+          "downloads": 83
         },
         {
           "month": "2026-04",
-          "downloads": 64
+          "downloads": 85
         },
         {
           "month": "2026-05",
@@ -3169,19 +3169,19 @@
         },
         {
           "month": "2026-06",
-          "downloads": 1120
+          "downloads": 612
         },
         {
           "month": "2026-07",
-          "downloads": 1868
+          "downloads": 2374
         },
         {
           "month": "2026-08",
-          "downloads": 494
+          "downloads": 493
         },
         {
           "month": "2026-09",
-          "downloads": 205
+          "downloads": 204
         },
         {
           "month": "2026-10",
@@ -3202,7 +3202,7 @@
     },
     {
       "name": "flutter_reach_five",
-      "totalDownloads": 9305,
+      "totalDownloads": 9309,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3214,46 +3214,46 @@
         },
         {
           "month": "2026-02",
-          "downloads": 317
+          "downloads": 316
         },
         {
           "month": "2026-03",
-          "downloads": 374
+          "downloads": 288
         },
         {
           "month": "2026-04",
-          "downloads": 424
+          "downloads": 510
         },
         {
           "month": "2026-05",
-          "downloads": 281
+          "downloads": 286
         },
         {
           "month": "2026-06",
-          "downloads": 2146
+          "downloads": 1769
         },
         {
           "month": "2026-07",
-          "downloads": 722
+          "downloads": 1095
         },
         {
           "month": "2026-08",
-          "downloads": 876
+          "downloads": 877
         },
         {
           "month": "2026-09",
-          "downloads": 1549
+          "downloads": 1550
         },
         {
           "month": "2026-10",
-          "downloads": 751
+          "downloads": 781
         },
         {
           "month": "2026-11",
-          "downloads": 701
+          "downloads": 673
         }
       ],
-      "momGrowthPct": -6.657789613848203,
+      "momGrowthPct": -13.828425096030731,
       "isGrowing": false,
       "stars": 3,
       "description": "This package allows you to use the methods from the reachFive android and ios native sdks in Flutter",
@@ -3263,7 +3263,7 @@
     },
     {
       "name": "flutter_milibris",
-      "totalDownloads": 16499,
+      "totalDownloads": 16504,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3279,27 +3279,27 @@
         },
         {
           "month": "2026-03",
-          "downloads": 866
+          "downloads": 216
         },
         {
           "month": "2026-04",
-          "downloads": 2560
+          "downloads": 3212
         },
         {
           "month": "2026-05",
-          "downloads": 2701
+          "downloads": 2720
         },
         {
           "month": "2026-06",
-          "downloads": 3800
+          "downloads": 3245
         },
         {
           "month": "2026-07",
-          "downloads": 1886
+          "downloads": 2428
         },
         {
           "month": "2026-08",
-          "downloads": 1291
+          "downloads": 1287
         },
         {
           "month": "2026-09",
@@ -3307,14 +3307,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 812
+          "downloads": 817
         },
         {
           "month": "2026-11",
-          "downloads": 732
+          "downloads": 728
         }
       ],
-      "momGrowthPct": -9.852216748768473,
+      "momGrowthPct": -10.893512851897185,
       "isGrowing": false,
       "stars": 1,
       "description": "A Flutter plugin that bridges Milibris SDKs, enabling encrypted archive",
@@ -3385,58 +3385,58 @@
     },
     {
       "name": "equatable_lint",
-      "totalDownloads": 1589,
+      "totalDownloads": 1591,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 245
+          "downloads": 244
         },
         {
           "month": "2026-01",
-          "downloads": 93
-        },
-        {
-          "month": "2026-02",
-          "downloads": 146
-        },
-        {
-          "month": "2026-03",
-          "downloads": 151
-        },
-        {
-          "month": "2026-04",
           "downloads": 94
         },
         {
+          "month": "2026-02",
+          "downloads": 145
+        },
+        {
+          "month": "2026-03",
+          "downloads": 132
+        },
+        {
+          "month": "2026-04",
+          "downloads": 114
+        },
+        {
           "month": "2026-05",
-          "downloads": 137
+          "downloads": 139
         },
         {
           "month": "2026-06",
-          "downloads": 170
+          "downloads": 143
         },
         {
           "month": "2026-07",
-          "downloads": 168
+          "downloads": 193
         },
         {
           "month": "2026-08",
-          "downloads": 124
+          "downloads": 126
         },
         {
           "month": "2026-09",
-          "downloads": 99
+          "downloads": 98
         },
         {
           "month": "2026-10",
-          "downloads": 84
+          "downloads": 85
         },
         {
           "month": "2026-11",
           "downloads": 78
         }
       ],
-      "momGrowthPct": -7.142857142857142,
+      "momGrowthPct": -8.235294117647058,
       "isGrowing": false,
       "stars": 6,
       "description": "This is a set of rules to make classes using Equatable more maintainable. We make sure here that every fields in an Equatable class is linked to the Equatable props getter.",
