@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T18:01:31.329Z",
+  "generatedAt": "2026-12-08T00:03:42.815Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
-      "totalDownloads": 6339648,
+      "totalDownloads": 6366520,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 125751
+          "downloads": 124953
         },
         {
           "month": "2025-07",
@@ -71,15 +71,15 @@
         },
         {
           "month": "2026-10",
-          "downloads": 569011
+          "downloads": 596681
         },
         {
           "month": "2026-11",
           "downloads": 649812
         }
       ],
-      "momGrowthPct": 14.20025271919172,
-      "isGrowing": true,
+      "momGrowthPct": 8.904422966375668,
+      "isGrowing": false,
       "stars": 1656,
       "description": "Rescale local images with React Native",
       "notFound": false,
@@ -87,11 +87,11 @@
     },
     {
       "name": "@bam.tech/react-navigation-visualizer-dev-plugin",
-      "totalDownloads": 1518758,
+      "totalDownloads": 1522915,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 2193
+          "downloads": 2192
         },
         {
           "month": "2025-07",
@@ -155,14 +155,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 74921
+          "downloads": 79079
         },
         {
           "month": "2026-11",
           "downloads": 92089
         }
       ],
-      "momGrowthPct": 22.914803593118087,
+      "momGrowthPct": 16.451902527851896,
       "isGrowing": true,
       "stars": 10,
       "description": "Visualization Tool based on Expo DevTools Plugin for React Navigation",
@@ -171,11 +171,11 @@
     },
     {
       "name": "@bam.tech/react-native-app-security",
-      "totalDownloads": 656654,
+      "totalDownloads": 661115,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 6937
+          "downloads": 6883
         },
         {
           "month": "2025-07",
@@ -239,14 +239,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 76940
+          "downloads": 81455
         },
         {
           "month": "2026-11",
           "downloads": 62487
         }
       ],
-      "momGrowthPct": -18.78476735118274,
+      "momGrowthPct": -23.28647719599779,
       "isGrowing": false,
       "stars": 225,
       "description": "Easily implement usual security measures in React Native Expo apps",
@@ -255,11 +255,11 @@
     },
     {
       "name": "@bam.tech/react-native-make",
-      "totalDownloads": 448235,
+      "totalDownloads": 449036,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 21494
+          "downloads": 21340
         },
         {
           "month": "2025-07",
@@ -323,15 +323,15 @@
         },
         {
           "month": "2026-10",
-          "downloads": 15072
+          "downloads": 16027
         },
         {
           "month": "2026-11",
           "downloads": 16696
         }
       ],
-      "momGrowthPct": 10.774946921443737,
-      "isGrowing": true,
+      "momGrowthPct": 4.174206027328883,
+      "isGrowing": false,
       "stars": 758,
       "description": "Everyday tools for simpler React Native development",
       "notFound": false,
@@ -339,11 +339,11 @@
     },
     {
       "name": "@bam.tech/eslint-plugin",
-      "totalDownloads": 163045,
+      "totalDownloads": 163721,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 7474
+          "downloads": 7464
         },
         {
           "month": "2025-07",
@@ -407,14 +407,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 17038
+          "downloads": 17724
         },
         {
           "month": "2026-11",
           "downloads": 10900
         }
       ],
-      "momGrowthPct": -36.025355088625425,
+      "momGrowthPct": -38.501466937485894,
       "isGrowing": false,
       "stars": 9,
       "description": "eslint plugin for bam projects",
@@ -423,7 +423,7 @@
     },
     {
       "name": "@bam.tech/react-native-config",
-      "totalDownloads": 72521,
+      "totalDownloads": 72571,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -491,14 +491,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 1033
+          "downloads": 1083
         },
         {
           "month": "2026-11",
           "downloads": 1550
         }
       ],
-      "momGrowthPct": 50.048402710551784,
+      "momGrowthPct": 43.12096029547553,
       "isGrowing": true,
       "stars": 3,
       "description": "Expose config variables to React Native apps",
@@ -507,11 +507,11 @@
     },
     {
       "name": "@bam.tech/react-native-keyevent-expo-config-plugin",
-      "totalDownloads": 62213,
+      "totalDownloads": 62253,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 3331
+          "downloads": 3324
         },
         {
           "month": "2025-07",
@@ -575,14 +575,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 4065
+          "downloads": 4112
         },
         {
           "month": "2026-11",
           "downloads": 2705
         }
       ],
-      "momGrowthPct": -33.456334563345635,
+      "momGrowthPct": -34.21692607003891,
       "isGrowing": false,
       "stars": 1,
       "description": "Config plugin to auto configure react-native-keyevent on prebuild",
@@ -591,11 +591,11 @@
     },
     {
       "name": "@bam.tech/lrud",
-      "totalDownloads": 147047,
+      "totalDownloads": 147782,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1992
+          "downloads": 1983
         },
         {
           "month": "2025-07",
@@ -659,14 +659,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 20555
+          "downloads": 21299
         },
         {
           "month": "2026-11",
           "downloads": 12905
         }
       ],
-      "momGrowthPct": -37.217222087083435,
+      "momGrowthPct": -39.41030095309639,
       "isGrowing": false,
       "stars": 2,
       "description": "Left, Right, Up, Down. A spatial navigation library for devices with input via directional controls",
@@ -675,11 +675,11 @@
     },
     {
       "name": "@bam.tech/flow-navigator",
-      "totalDownloads": 106885,
+      "totalDownloads": 107380,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 13398
+          "downloads": 13386
         },
         {
           "month": "2025-07",
@@ -743,15 +743,15 @@
         },
         {
           "month": "2026-10",
-          "downloads": 7652
+          "downloads": 8159
         },
         {
           "month": "2026-11",
           "downloads": 8892
         }
       ],
-      "momGrowthPct": 16.20491374803973,
-      "isGrowing": true,
+      "momGrowthPct": 8.983944110797893,
+      "isGrowing": false,
       "stars": 47,
       "description": "A flow navigator for react-navigation",
       "notFound": false,
@@ -759,11 +759,11 @@
     },
     {
       "name": "@bam.tech/react-native-graphql-transformer",
-      "totalDownloads": 32872,
+      "totalDownloads": 32934,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 2020
+          "downloads": 2014
         },
         {
           "month": "2025-07",
@@ -827,14 +827,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 1383
+          "downloads": 1451
         },
         {
           "month": "2026-11",
           "downloads": 980
         }
       ],
-      "momGrowthPct": -29.13955169920463,
+      "momGrowthPct": -32.46037215713301,
       "isGrowing": false,
       "stars": 22,
       "description": "Transform GraphQL source files with ReactNative",
@@ -843,7 +843,7 @@
     },
     {
       "name": "@bam.tech/tanstack-query-detect-waterfall",
-      "totalDownloads": 19187,
+      "totalDownloads": 19244,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -911,14 +911,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 1180
+          "downloads": 1237
         },
         {
           "month": "2026-11",
           "downloads": 1523
         }
       ],
-      "momGrowthPct": 29.067796610169495,
+      "momGrowthPct": 23.120452708164915,
       "isGrowing": true,
       "stars": 10,
       "description": "Detect waterfall queries in TanStack",
@@ -927,11 +927,11 @@
     },
     {
       "name": "@bam.tech/react-native-batch",
-      "totalDownloads": 14153,
+      "totalDownloads": 14158,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1434
+          "downloads": 1433
         },
         {
           "month": "2025-07",
@@ -995,14 +995,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 480
+          "downloads": 486
         },
         {
           "month": "2026-11",
           "downloads": 677
         }
       ],
-      "momGrowthPct": 41.041666666666664,
+      "momGrowthPct": 39.300411522633745,
       "isGrowing": true,
       "stars": 39,
       "description": "React Native integration of Batch.com SDK",
@@ -1011,11 +1011,11 @@
     },
     {
       "name": "react-native-performance",
-      "totalDownloads": 16024683,
+      "totalDownloads": 16055741,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 358832
+          "downloads": 352312
         },
         {
           "month": "2025-07",
@@ -1079,14 +1079,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 874381
+          "downloads": 911959
         },
         {
           "month": "2026-11",
           "downloads": 1086634
         }
       ],
-      "momGrowthPct": 24.274658301129598,
+      "momGrowthPct": 19.15382160820826,
       "isGrowing": true,
       "stars": 1062,
       "description": "Measure React Native performance",
@@ -1095,11 +1095,11 @@
     },
     {
       "name": "react-native-image-resizer",
-      "totalDownloads": 2932476,
+      "totalDownloads": 2938484,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 137149
+          "downloads": 135902
         },
         {
           "month": "2025-07",
@@ -1163,14 +1163,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 167118
+          "downloads": 174373
         },
         {
           "month": "2026-11",
           "downloads": 176971
         }
       ],
-      "momGrowthPct": 5.895834081307819,
+      "momGrowthPct": 1.489909561686729,
       "isGrowing": false,
       "stars": 1656,
       "description": "Rescale local images with React Native",
@@ -1179,11 +1179,11 @@
     },
     {
       "name": "react-native-hide-with-keyboard",
-      "totalDownloads": 135942,
+      "totalDownloads": 136203,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 6677
+          "downloads": 6646
         },
         {
           "month": "2025-07",
@@ -1247,14 +1247,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 6347
+          "downloads": 6639
         },
         {
           "month": "2026-11",
           "downloads": 7334
         }
       ],
-      "momGrowthPct": 15.550653852213644,
+      "momGrowthPct": 10.468444042777527,
       "isGrowing": true,
       "stars": 122,
       "description": "Hide components when keyboard is shown",
@@ -1263,11 +1263,11 @@
     },
     {
       "name": "react-native-image-header-scroll-view",
-      "totalDownloads": 167396,
+      "totalDownloads": 168123,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 4774
+          "downloads": 4733
         },
         {
           "month": "2025-07",
@@ -1331,14 +1331,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 11951
+          "downloads": 12719
         },
         {
           "month": "2026-11",
           "downloads": 9275
         }
       ],
-      "momGrowthPct": -22.391431679357375,
+      "momGrowthPct": -27.077600440286187,
       "isGrowing": false,
       "stars": 1020,
       "description": "ScrollView with an image in header which become a navbar",
@@ -1347,11 +1347,11 @@
     },
     {
       "name": "generator-rn-toolbox",
-      "totalDownloads": 104797,
+      "totalDownloads": 105266,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 2958
+          "downloads": 2943
         },
         {
           "month": "2025-07",
@@ -1415,14 +1415,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 10522
+          "downloads": 11006
         },
         {
           "month": "2026-11",
           "downloads": 5012
         }
       ],
-      "momGrowthPct": -52.36647025280365,
+      "momGrowthPct": -54.461202980192624,
       "isGrowing": false,
       "stars": 1189,
       "description": "React-Native generators to kickstart your project",
@@ -1435,7 +1435,7 @@
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 2916
+          "downloads": 2811
         },
         {
           "month": "2025-07",
@@ -1499,14 +1499,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 2557
+          "downloads": 2662
         },
         {
           "month": "2026-11",
           "downloads": 2736
         }
       ],
-      "momGrowthPct": 7.000391083300743,
+      "momGrowthPct": 2.779864763335838,
       "isGrowing": false,
       "stars": 758,
       "description": "Please see [@bam.tech/react-native-make](https://github.com/bamlab/react-native-make)",
@@ -1515,11 +1515,11 @@
     },
     {
       "name": "redux-enhancer-react-native-appstate",
-      "totalDownloads": 93786,
+      "totalDownloads": 93894,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 3738
+          "downloads": 3727
         },
         {
           "month": "2025-07",
@@ -1583,14 +1583,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 4238
+          "downloads": 4357
         },
         {
           "month": "2026-11",
           "downloads": 8203
         }
       ],
-      "momGrowthPct": 93.55828220858896,
+      "momGrowthPct": 88.27174661464309,
       "isGrowing": true,
       "stars": 89,
       "description": "Connect your App State changes directly to your Redux store",
@@ -1599,11 +1599,11 @@
     },
     {
       "name": "react-tv-space-navigation",
-      "totalDownloads": 139958,
+      "totalDownloads": 140716,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1921
+          "downloads": 1912
         },
         {
           "month": "2025-07",
@@ -1667,14 +1667,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 20796
+          "downloads": 21563
         },
         {
           "month": "2026-11",
           "downloads": 13010
         }
       ],
-      "momGrowthPct": -37.439892286978264,
+      "momGrowthPct": -39.665167184529054,
       "isGrowing": false,
       "stars": 322,
       "description": "![banner](./docs/banner.png)",
@@ -1683,11 +1683,11 @@
     },
     {
       "name": "react-native-formik",
-      "totalDownloads": 181922,
+      "totalDownloads": 182333,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 10872
+          "downloads": 10818
         },
         {
           "month": "2025-07",
@@ -1751,14 +1751,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 12659
+          "downloads": 13124
         },
         {
           "month": "2026-11",
           "downloads": 11062
         }
       ],
-      "momGrowthPct": -12.61553045264239,
+      "momGrowthPct": -15.711673270344406,
       "isGrowing": false,
       "stars": 397,
       "description": "Make the most of your React Native forms with Formik",
@@ -1767,7 +1767,7 @@
     },
     {
       "name": "rn-camera-roll",
-      "totalDownloads": 682,
+      "totalDownloads": 683,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1835,14 +1835,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 40
+          "downloads": 41
         },
         {
           "month": "2026-11",
           "downloads": 55
         }
       ],
-      "momGrowthPct": 37.5,
+      "momGrowthPct": 34.146341463414636,
       "isGrowing": true,
       "stars": 111,
       "description": "Camera Roll for react native Android",
@@ -1851,11 +1851,11 @@
     },
     {
       "name": "react-native-braintree-payments-drop-in",
-      "totalDownloads": 2757,
+      "totalDownloads": 2781,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 144
+          "downloads": 142
         },
         {
           "month": "2025-07",
@@ -1919,14 +1919,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 369
+          "downloads": 395
         },
         {
           "month": "2026-11",
           "downloads": 172
         }
       ],
-      "momGrowthPct": -53.387533875338754,
+      "momGrowthPct": -56.45569620253165,
       "isGrowing": false,
       "stars": 35,
       "description": "React Native integration of Braintree Drop-in",
@@ -1935,7 +1935,7 @@
     },
     {
       "name": "react-native-form-idable",
-      "totalDownloads": 2158,
+      "totalDownloads": 2161,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2003,14 +2003,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 291
+          "downloads": 294
         },
         {
           "month": "2026-11",
           "downloads": 309
         }
       ],
-      "momGrowthPct": 6.185567010309279,
+      "momGrowthPct": 5.1020408163265305,
       "isGrowing": false,
       "stars": 13,
       "description": "## Installation",
@@ -2019,7 +2019,7 @@
     },
     {
       "name": "react-redux-toolbox",
-      "totalDownloads": 37451,
+      "totalDownloads": 37492,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2087,14 +2087,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 1898
+          "downloads": 1939
         },
         {
           "month": "2026-11",
           "downloads": 2439
         }
       ],
-      "momGrowthPct": 28.503688092729192,
+      "momGrowthPct": 25.786487880350695,
       "isGrowing": true,
       "stars": 2,
       "description": "Set of utils for React and Redux development",
@@ -2271,7 +2271,7 @@
     },
     {
       "name": "react-native-photo-guideline-grid",
-      "totalDownloads": 306,
+      "totalDownloads": 308,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2339,14 +2339,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 37
+          "downloads": 39
         },
         {
           "month": "2026-11",
           "downloads": 37
         }
       ],
-      "momGrowthPct": 0,
+      "momGrowthPct": -5.128205128205128,
       "isGrowing": false,
       "stars": 11,
       "description": "A simple component to display a guideline grid according to Rule of thirds",
@@ -2355,7 +2355,7 @@
     },
     {
       "name": "generator-module-react-native",
-      "totalDownloads": 325,
+      "totalDownloads": 326,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2423,14 +2423,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 16
+          "downloads": 17
         },
         {
           "month": "2026-11",
           "downloads": 28
         }
       ],
-      "momGrowthPct": 75,
+      "momGrowthPct": 64.70588235294117,
       "isGrowing": true,
       "stars": 25,
       "description": "Generate react-native android module boilerplate",
@@ -2527,7 +2527,7 @@
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 16
+          "downloads": 15
         },
         {
           "month": "2025-07",
@@ -2591,14 +2591,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 83
+          "downloads": 84
         },
         {
           "month": "2026-11",
           "downloads": 346
         }
       ],
-      "momGrowthPct": 316.86746987951807,
+      "momGrowthPct": 311.9047619047619,
       "isGrowing": true,
       "stars": 25,
       "description": "Show a dialog on Android, allowing to choose an option using NumberPicker",
@@ -2607,7 +2607,7 @@
     },
     {
       "name": "cordova-camera-roll",
-      "totalDownloads": 254,
+      "totalDownloads": 255,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2675,14 +2675,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 12
+          "downloads": 13
         },
         {
           "month": "2026-11",
           "downloads": 34
         }
       ],
-      "momGrowthPct": 183.33333333333331,
+      "momGrowthPct": 161.53846153846155,
       "isGrowing": true,
       "stars": 0,
       "description": "The Cordova Camera Roll plugin makes it easy to read from the iOS camera roll.",
