@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:03:18.488Z",
+  "generatedAt": "2026-12-14T18:01:36.670Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -80,7 +80,7 @@
       ],
       "momGrowthPct": -1.0209972354020853,
       "isGrowing": false,
-      "stars": 1656,
+      "stars": 1655,
       "description": "Rescale local images with React Native",
       "notFound": false,
       "ecosystem": "npm"
@@ -1172,7 +1172,7 @@
       ],
       "momGrowthPct": -6.94356806326771,
       "isGrowing": false,
-      "stars": 1656,
+      "stars": 1655,
       "description": "Rescale local images with React Native",
       "notFound": false,
       "ecosystem": "npm"
@@ -3141,7 +3141,7 @@
     },
     {
       "name": "flutter_reach_five",
-      "totalDownloads": 9226,
+      "totalDownloads": 8937,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3153,19 +3153,19 @@
         },
         {
           "month": "2026-02",
-          "downloads": 297
+          "downloads": 317
         },
         {
           "month": "2026-03",
-          "downloads": 393
+          "downloads": 374
         },
         {
           "month": "2026-04",
-          "downloads": 422
+          "downloads": 424
         },
         {
           "month": "2026-05",
-          "downloads": 284
+          "downloads": 281
         },
         {
           "month": "2026-06",
@@ -3173,27 +3173,27 @@
         },
         {
           "month": "2026-07",
-          "downloads": 721
+          "downloads": 722
         },
         {
           "month": "2026-08",
-          "downloads": 1170
+          "downloads": 876
         },
         {
           "month": "2026-09",
-          "downloads": 1221
+          "downloads": 1549
         },
         {
           "month": "2026-10",
-          "downloads": 786
+          "downloads": 751
         },
         {
           "month": "2026-11",
-          "downloads": 990
+          "downloads": 701
         }
       ],
-      "momGrowthPct": 25.954198473282442,
-      "isGrowing": true,
+      "momGrowthPct": -6.657789613848203,
+      "isGrowing": false,
       "stars": 3,
       "description": "This package allows you to use the methods from the reachFive android and ios native sdks in Flutter",
       "notFound": false,
