@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:02:53.979Z",
+  "generatedAt": "2026-12-15T18:01:51.326Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -2836,58 +2836,58 @@
     },
     {
       "name": "adaptive_test",
-      "totalDownloads": 99546,
+      "totalDownloads": 99566,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 2610
+          "downloads": 2614
         },
         {
           "month": "2026-01",
-          "downloads": 4458
+          "downloads": 4457
         },
         {
           "month": "2026-02",
-          "downloads": 5434
+          "downloads": 5487
         },
         {
           "month": "2026-03",
-          "downloads": 8099
+          "downloads": 6066
         },
         {
           "month": "2026-04",
-          "downloads": 7249
+          "downloads": 9241
         },
         {
           "month": "2026-05",
-          "downloads": 8204
+          "downloads": 8194
         },
         {
           "month": "2026-06",
-          "downloads": 12950
+          "downloads": 9943
         },
         {
           "month": "2026-07",
-          "downloads": 9919
+          "downloads": 12947
         },
         {
           "month": "2026-08",
-          "downloads": 10663
+          "downloads": 10678
         },
         {
           "month": "2026-09",
-          "downloads": 12742
+          "downloads": 12799
         },
         {
           "month": "2026-10",
-          "downloads": 8403
+          "downloads": 8325
         },
         {
           "month": "2026-11",
           "downloads": 8815
         }
       ],
-      "momGrowthPct": 4.903010829465667,
+      "momGrowthPct": 5.885885885885886,
       "isGrowing": false,
       "stars": 21,
       "description": "A Flutter package to generate adaptive golden files during widget tests.",
@@ -2897,58 +2897,58 @@
     },
     {
       "name": "theodo_analysis",
-      "totalDownloads": 28572,
+      "totalDownloads": 28575,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 928
+          "downloads": 929
         },
         {
           "month": "2026-01",
-          "downloads": 662
+          "downloads": 661
         },
         {
           "month": "2026-02",
-          "downloads": 842
+          "downloads": 869
         },
         {
           "month": "2026-03",
-          "downloads": 2278
+          "downloads": 1580
         },
         {
           "month": "2026-04",
-          "downloads": 2960
+          "downloads": 3631
         },
         {
           "month": "2026-05",
-          "downloads": 2974
+          "downloads": 2979
         },
         {
           "month": "2026-06",
-          "downloads": 5013
+          "downloads": 4132
         },
         {
           "month": "2026-07",
-          "downloads": 2648
+          "downloads": 3524
         },
         {
           "month": "2026-08",
-          "downloads": 2317
+          "downloads": 2320
         },
         {
           "month": "2026-09",
-          "downloads": 3782
+          "downloads": 3780
         },
         {
           "month": "2026-10",
-          "downloads": 1990
+          "downloads": 1995
         },
         {
           "month": "2026-11",
-          "downloads": 2178
+          "downloads": 2175
         }
       ],
-      "momGrowthPct": 9.447236180904522,
+      "momGrowthPct": 9.022556390977442,
       "isGrowing": false,
       "stars": 2,
       "description": "Lint and dcm rules for Dart and Flutter used internally at Theodo Apps.",
