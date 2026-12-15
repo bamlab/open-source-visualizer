@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:04:13.153Z",
+  "generatedAt": "2026-12-15T06:03:08.820Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -1424,7 +1424,7 @@
       ],
       "momGrowthPct": -57.79368421052632,
       "isGrowing": false,
-      "stars": 1189,
+      "stars": 1188,
       "description": "React-Native generators to kickstart your project",
       "notFound": false,
       "ecosystem": "npm"
