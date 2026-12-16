@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:02:29.752Z",
+  "generatedAt": "2026-12-16T18:01:33.208Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -2836,58 +2836,58 @@
     },
     {
       "name": "adaptive_test",
-      "totalDownloads": 99566,
+      "totalDownloads": 99582,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 2614
+          "downloads": 1906
         },
         {
           "month": "2026-01",
-          "downloads": 4457
+          "downloads": 4954
         },
         {
           "month": "2026-02",
-          "downloads": 5487
+          "downloads": 5500
         },
         {
           "month": "2026-03",
-          "downloads": 6066
+          "downloads": 6147
         },
         {
           "month": "2026-04",
-          "downloads": 9241
+          "downloads": 9387
         },
         {
           "month": "2026-05",
-          "downloads": 8194
+          "downloads": 8180
         },
         {
           "month": "2026-06",
-          "downloads": 9943
+          "downloads": 9999
         },
         {
           "month": "2026-07",
-          "downloads": 12947
+          "downloads": 12972
         },
         {
           "month": "2026-08",
-          "downloads": 10678
+          "downloads": 10618
         },
         {
           "month": "2026-09",
-          "downloads": 12799
+          "downloads": 9963
         },
         {
           "month": "2026-10",
-          "downloads": 8325
+          "downloads": 11235
         },
         {
           "month": "2026-11",
-          "downloads": 8815
+          "downloads": 8721
         }
       ],
-      "momGrowthPct": 5.885885885885886,
+      "momGrowthPct": -22.376502002670225,
       "isGrowing": false,
       "stars": 21,
       "description": "A Flutter package to generate adaptive golden files during widget tests.",
