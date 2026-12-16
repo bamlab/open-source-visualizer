@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:04:09.199Z",
+  "generatedAt": "2026-12-16T06:02:21.430Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -1088,7 +1088,7 @@
       ],
       "momGrowthPct": 8.173266927551264,
       "isGrowing": false,
-      "stars": 1062,
+      "stars": 1063,
       "description": "Measure React Native performance",
       "notFound": false,
       "ecosystem": "npm"
