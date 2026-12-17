@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:01:45.871Z",
+  "generatedAt": "2026-12-17T18:01:26.377Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -2836,58 +2836,58 @@
     },
     {
       "name": "adaptive_test",
-      "totalDownloads": 99582,
+      "totalDownloads": 99991,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 1906
+          "downloads": 1922
         },
         {
           "month": "2026-01",
-          "downloads": 4954
+          "downloads": 5028
         },
         {
           "month": "2026-02",
-          "downloads": 5500
+          "downloads": 5564
         },
         {
           "month": "2026-03",
-          "downloads": 6147
+          "downloads": 6173
         },
         {
           "month": "2026-04",
-          "downloads": 9387
+          "downloads": 7852
         },
         {
           "month": "2026-05",
-          "downloads": 8180
+          "downloads": 10174
         },
         {
           "month": "2026-06",
-          "downloads": 9999
+          "downloads": 9728
         },
         {
           "month": "2026-07",
-          "downloads": 12972
+          "downloads": 12923
         },
         {
           "month": "2026-08",
-          "downloads": 10618
+          "downloads": 10677
         },
         {
           "month": "2026-09",
-          "downloads": 9963
+          "downloads": 10089
         },
         {
           "month": "2026-10",
-          "downloads": 11235
+          "downloads": 11079
         },
         {
           "month": "2026-11",
-          "downloads": 8721
+          "downloads": 8782
         }
       ],
-      "momGrowthPct": -22.376502002670225,
+      "momGrowthPct": -20.73291813340554,
       "isGrowing": false,
       "stars": 21,
       "description": "A Flutter package to generate adaptive golden files during widget tests.",
@@ -3202,7 +3202,7 @@
     },
     {
       "name": "http_cache_mmkv_store",
-      "totalDownloads": 5367,
+      "totalDownloads": 5374,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3210,7 +3210,7 @@
         },
         {
           "month": "2026-01",
-          "downloads": 30
+          "downloads": 33
         },
         {
           "month": "2026-02",
@@ -3218,42 +3218,42 @@
         },
         {
           "month": "2026-03",
-          "downloads": 84
-        },
-        {
-          "month": "2026-04",
           "downloads": 85
         },
         {
+          "month": "2026-04",
+          "downloads": 70
+        },
+        {
           "month": "2026-05",
-          "downloads": 76
+          "downloads": 90
         },
         {
           "month": "2026-06",
-          "downloads": 788
+          "downloads": 874
         },
         {
           "month": "2026-07",
-          "downloads": 2270
+          "downloads": 2212
         },
         {
           "month": "2026-08",
-          "downloads": 422
+          "downloads": 393
         },
         {
           "month": "2026-09",
-          "downloads": 129
+          "downloads": 150
         },
         {
           "month": "2026-10",
-          "downloads": 836
+          "downloads": 869
         },
         {
           "month": "2026-11",
-          "downloads": 560
+          "downloads": 511
         }
       ],
-      "momGrowthPct": -33.014354066985646,
+      "momGrowthPct": -41.19677790563866,
       "isGrowing": false,
       "stars": 156,
       "description": "A DB cache store implementation with mmkv for dio_cache_interceptor and http_cache_client packages.",
@@ -3324,58 +3324,58 @@
     },
     {
       "name": "flutter_lyra",
-      "totalDownloads": 8258,
+      "totalDownloads": 8261,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 421
+          "downloads": 443
         },
         {
           "month": "2026-01",
-          "downloads": 274
+          "downloads": 271
         },
         {
           "month": "2026-02",
-          "downloads": 242
+          "downloads": 250
         },
         {
           "month": "2026-03",
-          "downloads": 543
+          "downloads": 517
         },
         {
           "month": "2026-04",
-          "downloads": 389
+          "downloads": 376
         },
         {
           "month": "2026-05",
-          "downloads": 363
+          "downloads": 498
         },
         {
           "month": "2026-06",
-          "downloads": 919
+          "downloads": 843
         },
         {
           "month": "2026-07",
-          "downloads": 1088
+          "downloads": 1048
         },
         {
           "month": "2026-08",
-          "downloads": 836
+          "downloads": 933
         },
         {
           "month": "2026-09",
-          "downloads": 1254
+          "downloads": 1230
         },
         {
           "month": "2026-10",
-          "downloads": 1365
+          "downloads": 1331
         },
         {
           "month": "2026-11",
-          "downloads": 564
+          "downloads": 521
         }
       ],
-      "momGrowthPct": -58.681318681318686,
+      "momGrowthPct": -60.856498873027796,
       "isGrowing": false,
       "stars": 4,
       "description": "This package allows you to use the methods from the lyra android and ios native sdks in Flutter",
