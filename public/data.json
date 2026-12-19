@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T18:01:20.318Z",
+  "generatedAt": "2026-12-19T00:03:13.139Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
-      "totalDownloads": 6662001,
+      "totalDownloads": 6653303,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 72808
+          "downloads": 64110
         },
         {
           "month": "2025-07",
@@ -87,11 +87,11 @@
     },
     {
       "name": "@bam.tech/react-navigation-visualizer-dev-plugin",
-      "totalDownloads": 1585698,
+      "totalDownloads": 1585549,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1438
+          "downloads": 1289
         },
         {
           "month": "2025-07",
@@ -171,11 +171,11 @@
     },
     {
       "name": "@bam.tech/react-native-app-security",
-      "totalDownloads": 693811,
+      "totalDownloads": 693266,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 3400
+          "downloads": 2855
         },
         {
           "month": "2025-07",
@@ -255,11 +255,11 @@
     },
     {
       "name": "@bam.tech/react-native-make",
-      "totalDownloads": 448951,
+      "totalDownloads": 447904,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 12071
+          "downloads": 11024
         },
         {
           "month": "2025-07",
@@ -339,11 +339,11 @@
     },
     {
       "name": "@bam.tech/eslint-plugin",
-      "totalDownloads": 166875,
+      "totalDownloads": 166398,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 4285
+          "downloads": 3808
         },
         {
           "month": "2025-07",
@@ -423,11 +423,11 @@
     },
     {
       "name": "@bam.tech/react-native-config",
-      "totalDownloads": 71576,
+      "totalDownloads": 71366,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 3443
+          "downloads": 3233
         },
         {
           "month": "2025-07",
@@ -507,11 +507,11 @@
     },
     {
       "name": "@bam.tech/react-native-keyevent-expo-config-plugin",
-      "totalDownloads": 62548,
+      "totalDownloads": 62285,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 2122
+          "downloads": 1859
         },
         {
           "month": "2025-07",
@@ -591,11 +591,11 @@
     },
     {
       "name": "@bam.tech/lrud",
-      "totalDownloads": 155718,
+      "totalDownloads": 155551,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1238
+          "downloads": 1071
         },
         {
           "month": "2025-07",
@@ -675,11 +675,11 @@
     },
     {
       "name": "@bam.tech/flow-navigator",
-      "totalDownloads": 107996,
+      "totalDownloads": 107207,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 7739
+          "downloads": 6950
         },
         {
           "month": "2025-07",
@@ -759,11 +759,11 @@
     },
     {
       "name": "@bam.tech/react-native-graphql-transformer",
-      "totalDownloads": 32618,
+      "totalDownloads": 32490,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1150
+          "downloads": 1022
         },
         {
           "month": "2025-07",
@@ -843,11 +843,11 @@
     },
     {
       "name": "@bam.tech/tanstack-query-detect-waterfall",
-      "totalDownloads": 19863,
+      "totalDownloads": 19828,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 307
+          "downloads": 272
         },
         {
           "month": "2025-07",
@@ -927,11 +927,11 @@
     },
     {
       "name": "@bam.tech/react-native-batch",
-      "totalDownloads": 14622,
+      "totalDownloads": 14620,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1408
+          "downloads": 1406
         },
         {
           "month": "2025-07",
@@ -1011,11 +1011,11 @@
     },
     {
       "name": "react-native-performance",
-      "totalDownloads": 16565354,
+      "totalDownloads": 16541461,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 199313
+          "downloads": 175420
         },
         {
           "month": "2025-07",
@@ -1095,11 +1095,11 @@
     },
     {
       "name": "react-native-image-resizer",
-      "totalDownloads": 2986872,
+      "totalDownloads": 2974296,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 79252
+          "downloads": 66676
         },
         {
           "month": "2025-07",
@@ -1179,11 +1179,11 @@
     },
     {
       "name": "react-native-hide-with-keyboard",
-      "totalDownloads": 137163,
+      "totalDownloads": 136478,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 3966
+          "downloads": 3281
         },
         {
           "month": "2025-07",
@@ -1263,11 +1263,11 @@
     },
     {
       "name": "react-native-image-header-scroll-view",
-      "totalDownloads": 171123,
+      "totalDownloads": 170686,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 2911
+          "downloads": 2474
         },
         {
           "month": "2025-07",
@@ -1347,11 +1347,11 @@
     },
     {
       "name": "generator-rn-toolbox",
-      "totalDownloads": 106464,
+      "totalDownloads": 106332,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1843
+          "downloads": 1711
         },
         {
           "month": "2025-07",
@@ -1431,11 +1431,11 @@
     },
     {
       "name": "react-native-make",
-      "totalDownloads": 76649,
+      "totalDownloads": 76504,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1615
+          "downloads": 1470
         },
         {
           "month": "2025-07",
@@ -1515,11 +1515,11 @@
     },
     {
       "name": "redux-enhancer-react-native-appstate",
-      "totalDownloads": 95894,
+      "totalDownloads": 95608,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 2202
+          "downloads": 1916
         },
         {
           "month": "2025-07",
@@ -1599,11 +1599,11 @@
     },
     {
       "name": "react-tv-space-navigation",
-      "totalDownloads": 149165,
+      "totalDownloads": 148997,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 1156
+          "downloads": 988
         },
         {
           "month": "2025-07",
@@ -1683,11 +1683,11 @@
     },
     {
       "name": "react-native-formik",
-      "totalDownloads": 186898,
+      "totalDownloads": 186305,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 6525
+          "downloads": 5932
         },
         {
           "month": "2025-07",
@@ -1767,11 +1767,11 @@
     },
     {
       "name": "rn-camera-roll",
-      "totalDownloads": 784,
+      "totalDownloads": 781,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 30
+          "downloads": 27
         },
         {
           "month": "2025-07",
@@ -1851,11 +1851,11 @@
     },
     {
       "name": "react-native-braintree-payments-drop-in",
-      "totalDownloads": 2964,
+      "totalDownloads": 2958,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 99
+          "downloads": 93
         },
         {
           "month": "2025-07",
@@ -1935,11 +1935,11 @@
     },
     {
       "name": "react-native-form-idable",
-      "totalDownloads": 2376,
+      "totalDownloads": 2372,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 30
+          "downloads": 26
         },
         {
           "month": "2025-07",
@@ -2019,11 +2019,11 @@
     },
     {
       "name": "react-redux-toolbox",
-      "totalDownloads": 37962,
+      "totalDownloads": 37795,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 675
+          "downloads": 508
         },
         {
           "month": "2025-07",
@@ -2103,11 +2103,11 @@
     },
     {
       "name": "react-native-debugger-utils",
-      "totalDownloads": 314,
+      "totalDownloads": 312,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 3
+          "downloads": 1
         },
         {
           "month": "2025-07",
@@ -2187,11 +2187,11 @@
     },
     {
       "name": "redux-async-actions-factory",
-      "totalDownloads": 397,
+      "totalDownloads": 395,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 9
+          "downloads": 7
         },
         {
           "month": "2025-07",
@@ -2271,11 +2271,11 @@
     },
     {
       "name": "react-native-photo-guideline-grid",
-      "totalDownloads": 354,
+      "totalDownloads": 352,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 2
+          "downloads": 0
         },
         {
           "month": "2025-07",
@@ -2355,11 +2355,11 @@
     },
     {
       "name": "generator-module-react-native",
-      "totalDownloads": 352,
+      "totalDownloads": 350,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 6
+          "downloads": 4
         },
         {
           "month": "2025-07",
@@ -2439,11 +2439,11 @@
     },
     {
       "name": "devicelab-bot",
-      "totalDownloads": 414,
+      "totalDownloads": 412,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 5
+          "downloads": 3
         },
         {
           "month": "2025-07",
@@ -2523,11 +2523,11 @@
     },
     {
       "name": "react-native-numberpicker-dialog",
-      "totalDownloads": 2447,
+      "totalDownloads": 2444,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 13
+          "downloads": 10
         },
         {
           "month": "2025-07",
@@ -2607,11 +2607,11 @@
     },
     {
       "name": "cordova-camera-roll",
-      "totalDownloads": 274,
+      "totalDownloads": 272,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 3
+          "downloads": 1
         },
         {
           "month": "2025-07",
@@ -2691,11 +2691,11 @@
     },
     {
       "name": "react-native-text-input",
-      "totalDownloads": 506,
+      "totalDownloads": 504,
       "monthlyDownloads": [
         {
           "month": "2025-06",
-          "downloads": 19
+          "downloads": 17
         },
         {
           "month": "2025-07",
