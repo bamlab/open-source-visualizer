@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T06:02:57.111Z",
+  "generatedAt": "2026-12-21T12:02:19.851Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
-      "totalDownloads": 6669253,
+      "totalDownloads": 6674826,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -87,7 +87,7 @@
     },
     {
       "name": "@bam.tech/react-navigation-visualizer-dev-plugin",
-      "totalDownloads": 1591565,
+      "totalDownloads": 1592984,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -171,7 +171,7 @@
     },
     {
       "name": "@bam.tech/react-native-app-security",
-      "totalDownloads": 695097,
+      "totalDownloads": 695250,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -255,7 +255,7 @@
     },
     {
       "name": "@bam.tech/react-native-make",
-      "totalDownloads": 446781,
+      "totalDownloads": 446980,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -339,7 +339,7 @@
     },
     {
       "name": "@bam.tech/eslint-plugin",
-      "totalDownloads": 166318,
+      "totalDownloads": 166480,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -423,7 +423,7 @@
     },
     {
       "name": "@bam.tech/react-native-config",
-      "totalDownloads": 71107,
+      "totalDownloads": 71159,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -507,7 +507,7 @@
     },
     {
       "name": "@bam.tech/react-native-keyevent-expo-config-plugin",
-      "totalDownloads": 61808,
+      "totalDownloads": 61845,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -591,7 +591,7 @@
     },
     {
       "name": "@bam.tech/lrud",
-      "totalDownloads": 155822,
+      "totalDownloads": 155886,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -759,7 +759,7 @@
     },
     {
       "name": "@bam.tech/react-native-graphql-transformer",
-      "totalDownloads": 32223,
+      "totalDownloads": 32226,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -927,7 +927,7 @@
     },
     {
       "name": "@bam.tech/react-native-batch",
-      "totalDownloads": 14715,
+      "totalDownloads": 14757,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1011,7 +1011,7 @@
     },
     {
       "name": "react-native-performance",
-      "totalDownloads": 16572695,
+      "totalDownloads": 16581876,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1095,7 +1095,7 @@
     },
     {
       "name": "react-native-image-resizer",
-      "totalDownloads": 2969489,
+      "totalDownloads": 2971449,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1179,7 +1179,7 @@
     },
     {
       "name": "react-native-hide-with-keyboard",
-      "totalDownloads": 136071,
+      "totalDownloads": 136097,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1263,7 +1263,7 @@
     },
     {
       "name": "react-native-image-header-scroll-view",
-      "totalDownloads": 170335,
+      "totalDownloads": 170415,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1347,7 +1347,7 @@
     },
     {
       "name": "generator-rn-toolbox",
-      "totalDownloads": 106342,
+      "totalDownloads": 106376,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1431,7 +1431,7 @@
     },
     {
       "name": "react-native-make",
-      "totalDownloads": 76326,
+      "totalDownloads": 76354,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1515,7 +1515,7 @@
     },
     {
       "name": "redux-enhancer-react-native-appstate",
-      "totalDownloads": 95836,
+      "totalDownloads": 95990,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1599,7 +1599,7 @@
     },
     {
       "name": "react-tv-space-navigation",
-      "totalDownloads": 149296,
+      "totalDownloads": 149360,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1683,7 +1683,7 @@
     },
     {
       "name": "react-native-formik",
-      "totalDownloads": 186397,
+      "totalDownloads": 186468,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1851,7 +1851,7 @@
     },
     {
       "name": "react-native-braintree-payments-drop-in",
-      "totalDownloads": 2964,
+      "totalDownloads": 2980,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -1935,7 +1935,7 @@
     },
     {
       "name": "react-native-form-idable",
-      "totalDownloads": 2400,
+      "totalDownloads": 2401,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2019,7 +2019,7 @@
     },
     {
       "name": "react-redux-toolbox",
-      "totalDownloads": 37784,
+      "totalDownloads": 37787,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2355,7 +2355,7 @@
     },
     {
       "name": "generator-module-react-native",
-      "totalDownloads": 353,
+      "totalDownloads": 354,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2439,7 +2439,7 @@
     },
     {
       "name": "devicelab-bot",
-      "totalDownloads": 416,
+      "totalDownloads": 417,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -2523,7 +2523,7 @@
     },
     {
       "name": "react-native-numberpicker-dialog",
-      "totalDownloads": 2457,
+      "totalDownloads": 2479,
       "monthlyDownloads": [
         {
           "month": "2025-06",
@@ -3080,7 +3080,7 @@
     },
     {
       "name": "riverpod_community_mutation",
-      "totalDownloads": 3629,
+      "totalDownloads": 3399,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -3092,11 +3092,11 @@
         },
         {
           "month": "2026-02",
-          "downloads": 481
+          "downloads": 483
         },
         {
           "month": "2026-03",
-          "downloads": 243
+          "downloads": 242
         },
         {
           "month": "2026-04",
@@ -3104,7 +3104,7 @@
         },
         {
           "month": "2026-05",
-          "downloads": 150
+          "downloads": 149
         },
         {
           "month": "2026-06",
@@ -3116,11 +3116,11 @@
         },
         {
           "month": "2026-08",
-          "downloads": 282
+          "downloads": 197
         },
         {
           "month": "2026-09",
-          "downloads": 220
+          "downloads": 305
         },
         {
           "month": "2026-10",
@@ -3128,10 +3128,10 @@
         },
         {
           "month": "2026-11",
-          "downloads": 883
+          "downloads": 653
         }
       ],
-      "momGrowthPct": 147.3389355742297,
+      "momGrowthPct": 82.91316526610645,
       "isGrowing": true,
       "stars": 3,
       "description": "A mutation implementation for the riverpod community - made by Theodo",
