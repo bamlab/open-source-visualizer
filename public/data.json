@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:03:22.336Z",
+  "generatedAt": "2026-12-29T06:02:49.985Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -2775,43 +2775,43 @@
     },
     {
       "name": "riverpod_community_extensions",
-      "totalDownloads": 23975,
+      "totalDownloads": 23968,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 157
+          "downloads": 152
         },
         {
           "month": "2026-01",
-          "downloads": 739
+          "downloads": 738
         },
         {
           "month": "2026-02",
-          "downloads": 726
+          "downloads": 728
         },
         {
           "month": "2026-03",
-          "downloads": 1208
+          "downloads": 831
         },
         {
           "month": "2026-04",
-          "downloads": 717
+          "downloads": 1090
         },
         {
           "month": "2026-05",
-          "downloads": 2269
+          "downloads": 2272
         },
         {
           "month": "2026-06",
-          "downloads": 5222
+          "downloads": 4316
         },
         {
           "month": "2026-07",
-          "downloads": 2749
+          "downloads": 3655
         },
         {
           "month": "2026-08",
-          "downloads": 2547
+          "downloads": 2544
         },
         {
           "month": "2026-09",
@@ -2819,14 +2819,14 @@
         },
         {
           "month": "2026-10",
-          "downloads": 1842
+          "downloads": 1851
         },
         {
           "month": "2026-11",
-          "downloads": 2094
+          "downloads": 2086
         }
       ],
-      "momGrowthPct": 13.680781758957655,
+      "momGrowthPct": 12.695840086439764,
       "isGrowing": true,
       "stars": 9,
       "description": "Extends Riverpod ref types with additional helpers, to easily add common functionalities to your providers.",
@@ -2958,7 +2958,7 @@
     },
     {
       "name": "init",
-      "totalDownloads": 24278,
+      "totalDownloads": 24282,
       "monthlyDownloads": [
         {
           "month": "2025-12",
@@ -2966,39 +2966,39 @@
         },
         {
           "month": "2026-01",
-          "downloads": 515
+          "downloads": 520
         },
         {
           "month": "2026-02",
-          "downloads": 412
+          "downloads": 408
         },
         {
           "month": "2026-03",
-          "downloads": 1615
+          "downloads": 938
         },
         {
           "month": "2026-04",
-          "downloads": 2887
+          "downloads": 3564
         },
         {
           "month": "2026-05",
-          "downloads": 2923
+          "downloads": 2925
         },
         {
           "month": "2026-06",
-          "downloads": 4847
+          "downloads": 3991
         },
         {
           "month": "2026-07",
-          "downloads": 2544
+          "downloads": 3394
         },
         {
           "month": "2026-08",
-          "downloads": 2105
+          "downloads": 2109
         },
         {
           "month": "2026-09",
-          "downloads": 3442
+          "downloads": 3439
         },
         {
           "month": "2026-10",
@@ -3006,10 +3006,10 @@
         },
         {
           "month": "2026-11",
-          "downloads": 1248
+          "downloads": 1254
         }
       ],
-      "momGrowthPct": -23.856009762050032,
+      "momGrowthPct": -23.48993288590604,
       "isGrowing": false,
       "stars": 1,
       "description": "Init widget to execute initialization methods declaratively",
@@ -3202,15 +3202,15 @@
     },
     {
       "name": "http_cache_mmkv_store",
-      "totalDownloads": 5315,
+      "totalDownloads": 5309,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 8
+          "downloads": 6
         },
         {
           "month": "2026-01",
-          "downloads": 23
+          "downloads": 24
         },
         {
           "month": "2026-02",
@@ -3218,11 +3218,11 @@
         },
         {
           "month": "2026-03",
-          "downloads": 105
+          "downloads": 83
         },
         {
           "month": "2026-04",
-          "downloads": 64
+          "downloads": 85
         },
         {
           "month": "2026-05",
@@ -3230,19 +3230,19 @@
         },
         {
           "month": "2026-06",
-          "downloads": 1120
+          "downloads": 612
         },
         {
           "month": "2026-07",
-          "downloads": 1868
+          "downloads": 2374
         },
         {
           "month": "2026-08",
-          "downloads": 494
+          "downloads": 493
         },
         {
           "month": "2026-09",
-          "downloads": 205
+          "downloads": 204
         },
         {
           "month": "2026-10",
@@ -3385,58 +3385,58 @@
     },
     {
       "name": "equatable_lint",
-      "totalDownloads": 1418,
+      "totalDownloads": 1420,
       "monthlyDownloads": [
         {
           "month": "2025-12",
-          "downloads": 74
+          "downloads": 73
         },
         {
           "month": "2026-01",
-          "downloads": 93
-        },
-        {
-          "month": "2026-02",
-          "downloads": 146
-        },
-        {
-          "month": "2026-03",
-          "downloads": 151
-        },
-        {
-          "month": "2026-04",
           "downloads": 94
         },
         {
+          "month": "2026-02",
+          "downloads": 145
+        },
+        {
+          "month": "2026-03",
+          "downloads": 132
+        },
+        {
+          "month": "2026-04",
+          "downloads": 114
+        },
+        {
           "month": "2026-05",
-          "downloads": 137
+          "downloads": 139
         },
         {
           "month": "2026-06",
-          "downloads": 170
+          "downloads": 143
         },
         {
           "month": "2026-07",
-          "downloads": 168
+          "downloads": 193
         },
         {
           "month": "2026-08",
-          "downloads": 124
+          "downloads": 126
         },
         {
           "month": "2026-09",
-          "downloads": 99
+          "downloads": 98
         },
         {
           "month": "2026-10",
-          "downloads": 84
+          "downloads": 85
         },
         {
           "month": "2026-11",
           "downloads": 78
         }
       ],
-      "momGrowthPct": -7.142857142857142,
+      "momGrowthPct": -8.235294117647058,
       "isGrowing": false,
       "stars": 6,
       "description": "This is a set of rules to make classes using Equatable more maintainable. We make sure here that every fields in an Equatable class is linked to the Equatable props getter.",
@@ -3474,30 +3474,30 @@
         },
         {
           "month": "2026-06",
-          "downloads": 123
+          "downloads": 107
         },
         {
           "month": "2026-07",
-          "downloads": 25
+          "downloads": 44
         },
         {
           "month": "2026-08",
-          "downloads": 31
-        },
-        {
-          "month": "2026-09",
           "downloads": 32
         },
         {
+          "month": "2026-09",
+          "downloads": 30
+        },
+        {
           "month": "2026-10",
-          "downloads": 17
+          "downloads": 16
         },
         {
           "month": "2026-11",
-          "downloads": 15
+          "downloads": 14
         }
       ],
-      "momGrowthPct": -11.76470588235294,
+      "momGrowthPct": -12.5,
       "isGrowing": false,
       "stars": 1,
       "description": "Easily keep your state in the url when using go_router in Flutter",
