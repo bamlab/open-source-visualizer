@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:02:18.928Z",
+  "generatedAt": "2026-12-31T18:01:13.593Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -1276,7 +1276,7 @@
       ],
       "momGrowthPct": -32.833659207763056,
       "isGrowing": false,
-      "stars": 1019,
+      "stars": 1018,
       "description": "ScrollView with an image in header which become a navbar",
       "notFound": false,
       "ecosystem": "npm"
@@ -1356,7 +1356,7 @@
       ],
       "momGrowthPct": -57.79368421052632,
       "isGrowing": false,
-      "stars": 1188,
+      "stars": 1187,
       "description": "React-Native generators to kickstart your project",
       "notFound": false,
       "ecosystem": "npm"
@@ -2700,54 +2700,54 @@
     },
     {
       "name": "adaptive_test",
-      "totalDownloads": 97676,
+      "totalDownloads": 98069,
       "monthlyDownloads": [
         {
           "month": "2026-01",
-          "downloads": 4954
+          "downloads": 5028
         },
         {
           "month": "2026-02",
-          "downloads": 5500
+          "downloads": 5564
         },
         {
           "month": "2026-03",
-          "downloads": 6147
+          "downloads": 6173
         },
         {
           "month": "2026-04",
-          "downloads": 9387
+          "downloads": 7852
         },
         {
           "month": "2026-05",
-          "downloads": 8180
+          "downloads": 10174
         },
         {
           "month": "2026-06",
-          "downloads": 9999
+          "downloads": 9728
         },
         {
           "month": "2026-07",
-          "downloads": 12972
+          "downloads": 12923
         },
         {
           "month": "2026-08",
-          "downloads": 10618
+          "downloads": 10677
         },
         {
           "month": "2026-09",
-          "downloads": 9963
+          "downloads": 10089
         },
         {
           "month": "2026-10",
-          "downloads": 11235
+          "downloads": 11079
         },
         {
           "month": "2026-11",
-          "downloads": 8721
+          "downloads": 8782
         }
       ],
-      "momGrowthPct": -22.376502002670225,
+      "momGrowthPct": -20.73291813340554,
       "isGrowing": false,
       "stars": 21,
       "description": "A Flutter package to generate adaptive golden files during widget tests.",
