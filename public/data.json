@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:01:13.593Z",
+  "generatedAt": "2027-01-01T00:04:26.842Z",
   "packages": [
     {
       "name": "@bam.tech/react-native-image-resizer",
@@ -72,9 +72,13 @@
         {
           "month": "2026-11",
           "downloads": 649812
+        },
+        {
+          "month": "2026-12",
+          "downloads": 593254
         }
       ],
-      "momGrowthPct": -1.0209972354020853,
+      "momGrowthPct": -8.703748161006567,
       "isGrowing": false,
       "stars": 1653,
       "description": "Rescale local images with React Native",
@@ -152,10 +156,14 @@
         {
           "month": "2026-11",
           "downloads": 92089
+        },
+        {
+          "month": "2026-12",
+          "downloads": 109051
         }
       ],
-      "momGrowthPct": 2.1859985130771533,
-      "isGrowing": false,
+      "momGrowthPct": 18.419138007796807,
+      "isGrowing": true,
       "stars": 10,
       "description": "Visualization Tool based on Expo DevTools Plugin for React Navigation",
       "notFound": false,
@@ -232,9 +240,13 @@
         {
           "month": "2026-11",
           "downloads": 62487
+        },
+        {
+          "month": "2026-12",
+          "downloads": 50072
         }
       ],
-      "momGrowthPct": -31.086848635235732,
+      "momGrowthPct": -19.868132571574886,
       "isGrowing": false,
       "stars": 225,
       "description": "Easily implement usual security measures in React Native Expo apps",
@@ -312,10 +324,14 @@
         {
           "month": "2026-11",
           "downloads": 16696
+        },
+        {
+          "month": "2026-12",
+          "downloads": 19695
         }
       ],
-      "momGrowthPct": -4.806431381492674,
-      "isGrowing": false,
+      "momGrowthPct": 17.962386200287494,
+      "isGrowing": true,
       "stars": 756,
       "description": "Everyday tools for simpler React Native development",
       "notFound": false,
@@ -392,9 +408,13 @@
         {
           "month": "2026-11",
           "downloads": 10900
+        },
+        {
+          "month": "2026-12",
+          "downloads": 11398
         }
       ],
-      "momGrowthPct": -43.04822613511678,
+      "momGrowthPct": 4.568807339449541,
       "isGrowing": false,
       "stars": 9,
       "description": "eslint plugin for bam projects",
@@ -472,9 +492,13 @@
         {
           "month": "2026-11",
           "downloads": 1550
+        },
+        {
+          "month": "2026-12",
+          "downloads": 1755
         }
       ],
-      "momGrowthPct": 34.31542461005199,
+      "momGrowthPct": 13.225806451612904,
       "isGrowing": true,
       "stars": 3,
       "description": "Expose config variables to React Native apps",
@@ -552,10 +576,14 @@
         {
           "month": "2026-11",
           "downloads": 2705
+        },
+        {
+          "month": "2026-12",
+          "downloads": 3307
         }
       ],
-      "momGrowthPct": -36.11242324043458,
-      "isGrowing": false,
+      "momGrowthPct": 22.255083179297596,
+      "isGrowing": true,
       "stars": 1,
       "description": "Config plugin to auto configure react-native-keyevent on prebuild",
       "notFound": false,
@@ -632,9 +660,13 @@
         {
           "month": "2026-11",
           "downloads": 12905
+        },
+        {
+          "month": "2026-12",
+          "downloads": 12816
         }
       ],
-      "momGrowthPct": -46.77911580336522,
+      "momGrowthPct": -0.6896551724137931,
       "isGrowing": false,
       "stars": 2,
       "description": "Left, Right, Up, Down. A spatial navigation library for devices with input via directional controls",
@@ -712,9 +744,13 @@
         {
           "month": "2026-11",
           "downloads": 8892
+        },
+        {
+          "month": "2026-12",
+          "downloads": 7304
         }
       ],
-      "momGrowthPct": -3.400325909831613,
+      "momGrowthPct": -17.858749437696805,
       "isGrowing": false,
       "stars": 47,
       "description": "A flow navigator for react-navigation",
@@ -792,10 +828,14 @@
         {
           "month": "2026-11",
           "downloads": 980
+        },
+        {
+          "month": "2026-12",
+          "downloads": 1140
         }
       ],
-      "momGrowthPct": -39.39393939393939,
-      "isGrowing": false,
+      "momGrowthPct": 16.3265306122449,
+      "isGrowing": true,
       "stars": 22,
       "description": "Transform GraphQL source files with ReactNative",
       "notFound": false,
@@ -872,10 +912,14 @@
         {
           "month": "2026-11",
           "downloads": 1523
+        },
+        {
+          "month": "2026-12",
+          "downloads": 1861
         }
       ],
-      "momGrowthPct": 9.097421203438396,
-      "isGrowing": false,
+      "momGrowthPct": 22.193040052527905,
+      "isGrowing": true,
       "stars": 10,
       "description": "Detect waterfall queries in TanStack",
       "notFound": false,
@@ -952,9 +996,13 @@
         {
           "month": "2026-11",
           "downloads": 677
+        },
+        {
+          "month": "2026-12",
+          "downloads": 1454
         }
       ],
-      "momGrowthPct": 36.49193548387097,
+      "momGrowthPct": 114.77104874446084,
       "isGrowing": true,
       "stars": 39,
       "description": "React Native integration of Batch.com SDK",
@@ -1032,9 +1080,13 @@
         {
           "month": "2026-11",
           "downloads": 1086634
+        },
+        {
+          "month": "2026-12",
+          "downloads": 1183988
         }
       ],
-      "momGrowthPct": 8.173266927551264,
+      "momGrowthPct": 8.959226381651963,
       "isGrowing": false,
       "stars": 1063,
       "description": "Measure React Native performance",
@@ -1112,9 +1164,13 @@
         {
           "month": "2026-11",
           "downloads": 176971
+        },
+        {
+          "month": "2026-12",
+          "downloads": 189184
         }
       ],
-      "momGrowthPct": -6.94356806326771,
+      "momGrowthPct": 6.90113069372948,
       "isGrowing": false,
       "stars": 1653,
       "description": "Rescale local images with React Native",
@@ -1192,9 +1248,13 @@
         {
           "month": "2026-11",
           "downloads": 7334
+        },
+        {
+          "month": "2026-12",
+          "downloads": 6555
         }
       ],
-      "momGrowthPct": 0.7279219887378108,
+      "momGrowthPct": -10.621761658031089,
       "isGrowing": false,
       "stars": 122,
       "description": "Hide components when keyboard is shown",
@@ -1272,9 +1332,13 @@
         {
           "month": "2026-11",
           "downloads": 9275
+        },
+        {
+          "month": "2026-12",
+          "downloads": 6844
         }
       ],
-      "momGrowthPct": -32.833659207763056,
+      "momGrowthPct": -26.21024258760108,
       "isGrowing": false,
       "stars": 1018,
       "description": "ScrollView with an image in header which become a navbar",
@@ -1352,9 +1416,13 @@
         {
           "month": "2026-11",
           "downloads": 5012
+        },
+        {
+          "month": "2026-12",
+          "downloads": 3106
         }
       ],
-      "momGrowthPct": -57.79368421052632,
+      "momGrowthPct": -38.02873104549082,
       "isGrowing": false,
       "stars": 1187,
       "description": "React-Native generators to kickstart your project",
@@ -1432,10 +1500,14 @@
         {
           "month": "2026-11",
           "downloads": 2736
+        },
+        {
+          "month": "2026-12",
+          "downloads": 3242
         }
       ],
-      "momGrowthPct": -3.966303966303966,
-      "isGrowing": false,
+      "momGrowthPct": 18.494152046783626,
+      "isGrowing": true,
       "stars": 756,
       "description": "Please see [@bam.tech/react-native-make](https://github.com/bamlab/react-native-make)",
       "notFound": false,
@@ -1512,10 +1584,14 @@
         {
           "month": "2026-11",
           "downloads": 8203
+        },
+        {
+          "month": "2026-12",
+          "downloads": 7096
         }
       ],
-      "momGrowthPct": 71.46739130434783,
-      "isGrowing": true,
+      "momGrowthPct": -13.495062781909056,
+      "isGrowing": false,
       "stars": 88,
       "description": "Connect your App State changes directly to your Redux store",
       "notFound": false,
@@ -1592,9 +1668,13 @@
         {
           "month": "2026-11",
           "downloads": 13010
+        },
+        {
+          "month": "2026-12",
+          "downloads": 13430
         }
       ],
-      "momGrowthPct": -47.31086991738215,
+      "momGrowthPct": 3.2282859338970025,
       "isGrowing": false,
       "stars": 323,
       "description": "![banner](./docs/banner.png)",
@@ -1672,10 +1752,14 @@
         {
           "month": "2026-11",
           "downloads": 11062
+        },
+        {
+          "month": "2026-12",
+          "downloads": 15242
         }
       ],
-      "momGrowthPct": -23.4622569708711,
-      "isGrowing": false,
+      "momGrowthPct": 37.78701862231061,
+      "isGrowing": true,
       "stars": 396,
       "description": "Make the most of your React Native forms with Formik",
       "notFound": false,
@@ -1752,9 +1836,13 @@
         {
           "month": "2026-11",
           "downloads": 55
+        },
+        {
+          "month": "2026-12",
+          "downloads": 192
         }
       ],
-      "momGrowthPct": 27.906976744186046,
+      "momGrowthPct": 249.09090909090907,
       "isGrowing": true,
       "stars": 111,
       "description": "Camera Roll for react native Android",
@@ -1832,10 +1920,14 @@
         {
           "month": "2026-11",
           "downloads": 172
+        },
+        {
+          "month": "2026-12",
+          "downloads": 512
         }
       ],
-      "momGrowthPct": -57.94621026894865,
-      "isGrowing": false,
+      "momGrowthPct": 197.67441860465115,
+      "isGrowing": true,
       "stars": 35,
       "description": "React Native integration of Braintree Drop-in",
       "notFound": false,
@@ -1912,10 +2004,14 @@
         {
           "month": "2026-11",
           "downloads": 309
+        },
+        {
+          "month": "2026-12",
+          "downloads": 410
         }
       ],
-      "momGrowthPct": 4.040404040404041,
-      "isGrowing": false,
+      "momGrowthPct": 32.68608414239482,
+      "isGrowing": true,
       "stars": 13,
       "description": "## Installation",
       "notFound": false,
@@ -1992,10 +2088,14 @@
         {
           "month": "2026-11",
           "downloads": 2439
+        },
+        {
+          "month": "2026-12",
+          "downloads": 1563
         }
       ],
-      "momGrowthPct": 15.977175463623395,
-      "isGrowing": true,
+      "momGrowthPct": -35.916359163591636,
+      "isGrowing": false,
       "stars": 2,
       "description": "Set of utils for React and Redux development",
       "notFound": false,
@@ -2072,9 +2172,13 @@
         {
           "month": "2026-11",
           "downloads": 42
+        },
+        {
+          "month": "2026-12",
+          "downloads": 60
         }
       ],
-      "momGrowthPct": 281.8181818181818,
+      "momGrowthPct": 42.857142857142854,
       "isGrowing": true,
       "stars": 1,
       "description": "Utilities for React Native Debugger",
@@ -2152,9 +2256,13 @@
         {
           "month": "2026-11",
           "downloads": 36
+        },
+        {
+          "month": "2026-12",
+          "downloads": 68
         }
       ],
-      "momGrowthPct": 89.47368421052632,
+      "momGrowthPct": 88.88888888888889,
       "isGrowing": true,
       "stars": 13,
       "description": "Automaticaly adds loading and error states to your API calls, and a reset store to each of yours Redux stores.",
@@ -2232,10 +2340,14 @@
         {
           "month": "2026-11",
           "downloads": 37
+        },
+        {
+          "month": "2026-12",
+          "downloads": 85
         }
       ],
-      "momGrowthPct": -11.904761904761903,
-      "isGrowing": false,
+      "momGrowthPct": 129.72972972972974,
+      "isGrowing": true,
       "stars": 11,
       "description": "A simple component to display a guideline grid according to Rule of thirds",
       "notFound": false,
@@ -2312,9 +2424,13 @@
         {
           "month": "2026-11",
           "downloads": 28
+        },
+        {
+          "month": "2026-12",
+          "downloads": 65
         }
       ],
-      "momGrowthPct": 40,
+      "momGrowthPct": 132.14285714285714,
       "isGrowing": true,
       "stars": 25,
       "description": "Generate react-native android module boilerplate",
@@ -2392,10 +2508,14 @@
         {
           "month": "2026-11",
           "downloads": 36
+        },
+        {
+          "month": "2026-12",
+          "downloads": 66
         }
       ],
-      "momGrowthPct": -12.195121951219512,
-      "isGrowing": false,
+      "momGrowthPct": 83.33333333333334,
+      "isGrowing": true,
       "stars": 6,
       "description": "## Installation",
       "notFound": false,
@@ -2472,9 +2592,13 @@
         {
           "month": "2026-11",
           "downloads": 346
+        },
+        {
+          "month": "2026-12",
+          "downloads": 456
         }
       ],
-      "momGrowthPct": 297.7011494252873,
+      "momGrowthPct": 31.79190751445087,
       "isGrowing": true,
       "stars": 25,
       "description": "Show a dialog on Android, allowing to choose an option using NumberPicker",
@@ -2552,9 +2676,13 @@
         {
           "month": "2026-11",
           "downloads": 34
+        },
+        {
+          "month": "2026-12",
+          "downloads": 46
         }
       ],
-      "momGrowthPct": 88.88888888888889,
+      "momGrowthPct": 35.294117647058826,
       "isGrowing": true,
       "stars": 0,
       "description": "The Cordova Camera Roll plugin makes it easy to read from the iOS camera roll.",
@@ -2632,9 +2760,13 @@
         {
           "month": "2026-11",
           "downloads": 33
+        },
+        {
+          "month": "2026-12",
+          "downloads": 78
         }
       ],
-      "momGrowthPct": 57.14285714285714,
+      "momGrowthPct": 136.36363636363635,
       "isGrowing": true,
       "stars": 15,
       "description": "Provides Text Input component with colorization for password both on Android & iOS",
@@ -2643,7 +2775,7 @@
     },
     {
       "name": "riverpod_community_extensions",
-      "totalDownloads": 24018,
+      "totalDownloads": 26308,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -2688,10 +2820,14 @@
         {
           "month": "2026-11",
           "downloads": 1945
+        },
+        {
+          "month": "2026-12",
+          "downloads": 2290
         }
       ],
-      "momGrowthPct": -22.50996015936255,
-      "isGrowing": false,
+      "momGrowthPct": 17.737789203084834,
+      "isGrowing": true,
       "stars": 9,
       "description": "Extends Riverpod ref types with additional helpers, to easily add common functionalities to your providers.",
       "notFound": false,
@@ -2700,7 +2836,7 @@
     },
     {
       "name": "adaptive_test",
-      "totalDownloads": 98069,
+      "totalDownloads": 109431,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -2745,10 +2881,14 @@
         {
           "month": "2026-11",
           "downloads": 8782
+        },
+        {
+          "month": "2026-12",
+          "downloads": 11362
         }
       ],
-      "momGrowthPct": -20.73291813340554,
-      "isGrowing": false,
+      "momGrowthPct": 29.378273741744476,
+      "isGrowing": true,
       "stars": 21,
       "description": "A Flutter package to generate adaptive golden files during widget tests.",
       "notFound": false,
@@ -2757,7 +2897,7 @@
     },
     {
       "name": "theodo_analysis",
-      "totalDownloads": 27871,
+      "totalDownloads": 30508,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -2802,10 +2942,14 @@
         {
           "month": "2026-11",
           "downloads": 2084
+        },
+        {
+          "month": "2026-12",
+          "downloads": 2637
         }
       ],
-      "momGrowthPct": -23.718887262079065,
-      "isGrowing": false,
+      "momGrowthPct": 26.535508637236084,
+      "isGrowing": true,
       "stars": 2,
       "description": "Lint and dcm rules for Dart and Flutter used internally at Theodo Apps.",
       "notFound": false,
@@ -2814,7 +2958,7 @@
     },
     {
       "name": "init",
-      "totalDownloads": 24345,
+      "totalDownloads": 26724,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -2859,10 +3003,14 @@
         {
           "month": "2026-11",
           "downloads": 1171
+        },
+        {
+          "month": "2026-12",
+          "downloads": 2379
         }
       ],
-      "momGrowthPct": -47.01357466063348,
-      "isGrowing": false,
+      "momGrowthPct": 103.1596925704526,
+      "isGrowing": true,
       "stars": 1,
       "description": "Init widget to execute initialization methods declaratively",
       "notFound": false,
@@ -2871,7 +3019,7 @@
     },
     {
       "name": "app_attest_integrity",
-      "totalDownloads": 6377,
+      "totalDownloads": 7352,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -2916,10 +3064,14 @@
         {
           "month": "2026-11",
           "downloads": 1968
+        },
+        {
+          "month": "2026-12",
+          "downloads": 975
         }
       ],
-      "momGrowthPct": 19.128329297820823,
-      "isGrowing": true,
+      "momGrowthPct": -50.45731707317073,
+      "isGrowing": false,
       "stars": 5,
       "description": "A Flutter plugin to assess an app integrity. Uses App attest on iOS and app Integrity on Android.",
       "notFound": false,
@@ -2928,7 +3080,7 @@
     },
     {
       "name": "riverpod_community_mutation",
-      "totalDownloads": 3412,
+      "totalDownloads": 4216,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -2973,9 +3125,13 @@
         {
           "month": "2026-11",
           "downloads": 713
+        },
+        {
+          "month": "2026-12",
+          "downloads": 804
         }
       ],
-      "momGrowthPct": 64.66512702078522,
+      "momGrowthPct": 12.76297335203366,
       "isGrowing": true,
       "stars": 3,
       "description": "A mutation implementation for the riverpod community - made by Theodo",
@@ -2985,7 +3141,7 @@
     },
     {
       "name": "flutter_reach_five",
-      "totalDownloads": 8391,
+      "totalDownloads": 10008,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -3030,10 +3186,14 @@
         {
           "month": "2026-11",
           "downloads": 561
+        },
+        {
+          "month": "2026-12",
+          "downloads": 1617
         }
       ],
-      "momGrowthPct": -49.77618621307073,
-      "isGrowing": false,
+      "momGrowthPct": 188.23529411764704,
+      "isGrowing": true,
       "stars": 3,
       "description": "This package allows you to use the methods from the reachFive android and ios native sdks in Flutter",
       "notFound": false,
@@ -3042,7 +3202,7 @@
     },
     {
       "name": "http_cache_mmkv_store",
-      "totalDownloads": 5356,
+      "totalDownloads": 5874,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -3087,9 +3247,13 @@
         {
           "month": "2026-11",
           "downloads": 511
+        },
+        {
+          "month": "2026-12",
+          "downloads": 518
         }
       ],
-      "momGrowthPct": -41.19677790563866,
+      "momGrowthPct": 1.36986301369863,
       "isGrowing": false,
       "stars": 156,
       "description": "A DB cache store implementation with mmkv for dio_cache_interceptor and http_cache_client packages.",
@@ -3099,7 +3263,7 @@
     },
     {
       "name": "flutter_lyra",
-      "totalDownloads": 7818,
+      "totalDownloads": 9129,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -3144,10 +3308,14 @@
         {
           "month": "2026-11",
           "downloads": 521
+        },
+        {
+          "month": "2026-12",
+          "downloads": 1311
         }
       ],
-      "momGrowthPct": -60.856498873027796,
-      "isGrowing": false,
+      "momGrowthPct": 151.63147792706332,
+      "isGrowing": true,
       "stars": 4,
       "description": "This package allows you to use the methods from the lyra android and ios native sdks in Flutter",
       "notFound": false,
@@ -3156,7 +3324,7 @@
     },
     {
       "name": "flutter_milibris",
-      "totalDownloads": 16554,
+      "totalDownloads": 17085,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -3201,9 +3369,13 @@
         {
           "month": "2026-11",
           "downloads": 682
+        },
+        {
+          "month": "2026-12",
+          "downloads": 531
         }
       ],
-      "momGrowthPct": -35.721017907634305,
+      "momGrowthPct": -22.14076246334311,
       "isGrowing": false,
       "stars": 1,
       "description": "A Flutter plugin that bridges Milibris SDKs, enabling encrypted archive",
@@ -3213,7 +3385,7 @@
     },
     {
       "name": "equatable_lint",
-      "totalDownloads": 1360,
+      "totalDownloads": 1578,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -3258,10 +3430,14 @@
         {
           "month": "2026-11",
           "downloads": 81
+        },
+        {
+          "month": "2026-12",
+          "downloads": 218
         }
       ],
-      "momGrowthPct": -18.181818181818183,
-      "isGrowing": false,
+      "momGrowthPct": 169.1358024691358,
+      "isGrowing": true,
       "stars": 6,
       "description": "This is a set of rules to make classes using Equatable more maintainable. We make sure here that every fields in an Equatable class is linked to the Equatable props getter.",
       "notFound": false,
@@ -3270,7 +3446,7 @@
     },
     {
       "name": "go_router_url_watcher",
-      "totalDownloads": 246,
+      "totalDownloads": 274,
       "monthlyDownloads": [
         {
           "month": "2026-01",
@@ -3315,10 +3491,14 @@
         {
           "month": "2026-11",
           "downloads": 16
+        },
+        {
+          "month": "2026-12",
+          "downloads": 28
         }
       ],
-      "momGrowthPct": -23.809523809523807,
-      "isGrowing": false,
+      "momGrowthPct": 75,
+      "isGrowing": true,
       "stars": 1,
       "description": "Easily keep your state in the url when using go_router in Flutter",
       "notFound": false,
